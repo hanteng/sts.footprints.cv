@@ -16,9 +16,10 @@ website:
         href: index.xml
 format:
   html:
+    respect-user-color-scheme: true
     theme:
-      - spacelab
-      - brand
+      light: spacelab
+      dark: spacelab
     css: styles.css
 
 
