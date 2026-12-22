@@ -1,0 +1,16 @@
+---
+title: "Socio-technical Systems: Thinking Geo-Political Footprints"
+listing:
+  contents: posts
+  feed: 
+    categories: [posts, cases]
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+

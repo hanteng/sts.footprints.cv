@@ -1,0 +1,25 @@
+project:
+  type: website
+
+website:
+  description: "Socio-technical Systems: Thinking Geo-Political Footprints"
+  site-url: https://sts.footprints.cv # you must change this appropriately for RSS feeds to work properly
+  title: "sts.footprints.cv"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/hanteng/sts.footprints.cv
+      - icon: bluesky
+        href: https://sts.footprints.cv
+      - icon: rss
+        href: index.xml
+format:
+  html:
+    theme:
+      - spacelab
+      - brand
+    css: styles.css
+
+
+
