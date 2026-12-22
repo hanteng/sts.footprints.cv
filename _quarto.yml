@@ -2,9 +2,9 @@ project:
   type: website
 
 website:
-  description: "Socio-technical Systems: Thinking Geo-Political Footprints"
-  site-url: https://sts.footprints.cv # you must change this appropriately for RSS feeds to work properly
   title: "sts.footprints.cv"
+  description: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints"
+  site-url: https://sts.footprints.cv # you must change this appropriately for RSS feeds to work properly
   navbar:
     right:
       - about.qmd
@@ -22,5 +22,18 @@ format:
       dark: spacelab
     css: styles.css
 
+lang: en
 
+babelquarto:
+  title-zh-TW: "sts.footprints.cv"
+  description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
+  mainlanguage: en
+  languages:
+    - zh-TW
+  languagelinks: navbar
+  languagecodes:
+    - name: en
+      text: English
+    - name: zh-TW
+      text: 繁體中文
 

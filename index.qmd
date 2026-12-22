@@ -1,5 +1,5 @@
 ---
-title: "Socio-technical Systems: Thinking Geo-Political Footprints"
+title: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints"
 listing:
   contents: posts
   feed: 
