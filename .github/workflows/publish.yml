@@ -41,13 +41,6 @@ jobs:
           r-version: '4.6.2'
           use-public-rspm: true
 
-      - name: Install R dependencies
-        uses: r-lib/actions/setup-r-dependencies@v2
-        with:
-          extra-repositories: https://ropensci.r-universe.dev
-          packages: |
-            any::babelquarto
-
       - name: Render multilingual website
         run: |
           babelquarto::render_website()
