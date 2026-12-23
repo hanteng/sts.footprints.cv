@@ -1,8 +1,8 @@
 ---
 title: "Post With Code"
-author: "Harlow Malloc"
+author: "Han-Teng Liao"
 date: "2026-12-22"
-categories: [news, code, analysis]
+categories: [code, analysis]
 image: "image.jpg"
 ---
 

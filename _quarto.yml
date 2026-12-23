@@ -7,7 +7,7 @@ website:
   site-url: https://sts.footprints.cv # you must change this appropriately for RSS feeds to work properly
   navbar:
     right:
-      - about.qmd
+      - page-about.qmd
       - icon: github
         href: https://github.com/hanteng/sts.footprints.cv
       - icon: bluesky
