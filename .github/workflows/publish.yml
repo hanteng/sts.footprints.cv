@@ -40,6 +40,9 @@ jobs:
         with:
           r-version: '4.6.2'
           use-public-rspm: true
+          
+      - name: Install babelquarto
+        run: Rscript -e 'install.packages("babelquarto", repos = c("https://ropensci.r-universe.dev", "https://cloud.r-project.org"))'
 
       - name: Render multilingual website
         run: |
