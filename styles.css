@@ -1,1 +1,2 @@
 /* css styles */
+body { background: var(--bs-body-bg); color: var(--bs-body-color); }

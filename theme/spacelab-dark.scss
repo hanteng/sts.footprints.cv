@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+$body-bg: #1b1f24;
+$body-color: #e6e9ee;
+$card-bg: lighten($body-bg, 4%);
+$dropdown-bg: $card-bg;
+$input-bg: $card-bg;
+$border-color: lighten($body-bg, 14%);
+
+$navbar-dark-bg: $body-bg !default;
+$navbar-dark-color:          rgba($body-color, .85) !default;
+$navbar-dark-hover-color:    $body-color !default;
+$navbar-dark-active-color:   $body-color !default;
+$navbar-dark-brand-color:    $body-color !default;
+
+$headings-color:             $body-color !default;
+
+$dropdown-bg:                $card-bg !default;
+$dropdown-color:             $body-color !default;
+$dropdown-border-color:      $border-color !default;
+$dropdown-link-color:        $body-color !default;
+$dropdown-link-hover-color:  $body-color !default;
+$dropdown-link-hover-bg:     lighten($card-bg, 6%) !default;

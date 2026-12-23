@@ -18,8 +18,8 @@ format:
   html:
     respect-user-color-scheme: true
     theme:
+      dark: [spacelab, theme/spacelab-dark.scss]
       light: spacelab
-      dark: spacelab
     css: styles.css
 
 lang: en
@@ -37,3 +37,8 @@ babelquarto:
     - name: zh-TW
       text: 繁體中文
 
+language:
+  zh-TW:
+    title-block-published: "發佈日期"
+    section-title-abstract: "摘要"
+    section-title-appendices: "附錄"

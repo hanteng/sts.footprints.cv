@@ -3,7 +3,7 @@ title: "社會技術系統：洞察地緣政治與地緣經濟的發展軌跡"
 listing:
   contents: posts
   feed:
-    categories: [concepts, reviews, signals, dynamics, scenarios]
+    categories: [概念, 評述, 訊號, 動態, 情境, posts]
   sort: "date desc"
   type: default
   categories: true
