@@ -17,7 +17,7 @@ about:
       href: https://linkedin.com
 ---
 
-運用**社會技術系統思維（Socio-technical Systems Thinking）**，探索`地緣政治`與`地緣經濟`的變遷`發展軌跡`，並致力達成：
+運用**社會技術系統思維**（Socio-technical Systems Thinking）看 AI，探索`地緣政治`與`地緣經濟`的變遷 **發展軌跡**，並致力達成：
 
 ## **預判新興趨勢與因應各種可能情勢：**
 * **訊號（Signals）：** 哪些事物正在改變？有哪些新興發展值得關注？
