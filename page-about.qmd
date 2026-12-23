@@ -19,21 +19,21 @@ about:
 
 Through **socio-technical systems thinking**, especially on AI, this site explores `geopolitical` and `geo-economic` dynamic **footprints** to:
 
-## **Anticipate emerging trends and contingencies:**
+## **Anticipate emerging trends and contingencies 🔭:**
 
-* **Signals:** What is changing, and what emerging developments deserve attention?
-* **Dynamics:** Why are these changes occurring, and how do different systems interact?
-* **Scenarios:** What might happen next, and how could institutions respond?
+* 📡 **Signals:** What is changing, and what emerging developments deserve attention?
+* 🔄 **Dynamics:** Why are these changes occurring, and how do different systems interact?
+* 🚦 **Scenarios:** What might happen next, and how could institutions respond?
 
-## **Build and critically assess knowledge foundations:**
+## **Build and critically assess knowledge foundations 🧱:**
 
-* **Concepts:** What theories, frameworks, and ideas help explain socio-technical systems?
-* **Reviews:** What insights can we draw from relevant research, articles, and books?
+* 📚 **Concepts:** What theories, frameworks, and ideas help explain socio-technical systems?
+* 🕵 **Reviews:** What insights can we draw from relevant research, articles, and books?
 
 Together, these five categories support two complementary approaches:
 
-- **Forward-looking analysis:** Signals → Dynamics → Scenarios
-- **Knowledge foundations:** Concepts → Reviews
+- 🔭 **Forward-looking analysis:** Signals → Dynamics → Scenarios
+- 🧱 **Knowledge foundations:** Concepts → Reviews
 
 ## From Socio-Technical Understanding to Strategic Intelligence
 

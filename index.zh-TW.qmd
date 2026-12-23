@@ -1,5 +1,5 @@
 ---
-title: "社會技術系統 STS：思考 地緣政治 與 地緣經濟 發展軌跡的洞察"
+title: "社會技術系統：思考 地緣政治 與 地緣經濟 軌跡洞察"
 listing:
   contents: posts
   feed:
