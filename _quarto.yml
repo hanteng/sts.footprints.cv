@@ -22,8 +22,8 @@ format:
   html:
     respect-user-color-scheme: true
     theme:
-      dark: [spacelab, theme/spacelab-dark.scss]
-      light: spacelab
+      dark: [spacelab, theme/spacelab-dark.scss, custom.scss]
+      light: [spacelab, custom.scss]
     css: styles.css
     include-in-header:
       text: |

@@ -1,2 +1,32 @@
 /* css styles */
 body { background: var(--bs-body-bg); color: var(--bs-body-color); }
+
+/* Import clean Google Fonts for Traditional Chinese + Code (optional, remove if offline-only) */
+@import url('https://googleapis.com');
+
+/* 1. Better line-height & readability for Traditional Chinese prose */
+:lang(zh-TW), :lang(zh-Hant), body {
+  line-height: 1.75;
+  letter-spacing: 0.02em;
+}
+
+/* 1. Override Bootstrap's native monospace variable */
+:root {
+  --bs-font-sans-serif: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  --bs-font-monospace: 'JetBrains Mono', 'Noto Sans Mono CJK TC', 'Microsoft JhengHei', monospace;
+}
+
+/* 2. Bootstrap's native code selector + breathing room next to Chinese text */
+pre, code, kbd, samp {
+  font-family: var(--bs-font-monospace);
+  letter-spacing: 1;
+}
+
+
+/* 3. Fix code blocks containing Chinese comments or strings 
+pre code, div.sourceCode pre {
+  font-family: 'JetBrains Mono', 'Noto Sans Mono CJK TC', 'Microsoft JhengHei', monospace;
+  line-height: 1.6;
+  letter-spacing: 0; /* Prevents stretched ASCII alignment in code blocks */
+}
+*/
