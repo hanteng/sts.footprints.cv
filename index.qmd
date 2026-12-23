@@ -1,5 +1,5 @@
 ---
-title: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints"
+title: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints for Foresignts"
 listing:
   contents: posts
   feed:
@@ -13,7 +13,7 @@ page-layout: full
 title-block-banner: true
 ---
 
-This site explores geopolitical and geo-economic transformations through
+This site explores geopolitical and geo-economic transformation footprints  through 
 **socio-technical systems thinking**, pursuing two complementary aims:
 
 - **Anticipate emerging trends and contingencies:**
