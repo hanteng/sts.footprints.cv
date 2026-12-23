@@ -3,9 +3,13 @@ project:
 
 website:
   title: "sts.footprints.cv"
+  favicon: favicon-96x96.png
   description: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints"
   site-url: https://sts.footprints.cv # you must change this appropriately for RSS feeds to work properly
   navbar:
+    logo: favicon.svg
+    logo-alt: "Site Logo"
+    logo-href: index.html # Defaults to the root pag
     right:
       - page-about.qmd
       - icon: github
@@ -21,21 +25,28 @@ format:
       dark: [spacelab, theme/spacelab-dark.scss]
       light: spacelab
     css: styles.css
+    include-in-header:
+      text: |
+        <link rel="icon" type="image/png" href="/favicon-96x96.png?v=20261223" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261223" />
+        <link rel="shortcut icon" href="/favicon.ico?v=20261223" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261223" />
+        <meta name="apple-mobile-web-app-title" content="sts frame" />
+        <link rel="manifest" href="/site.webmanifest?v=20261223" />
 
 lang: en
 
 babelquarto:
-  title-zh-TW: "sts.footprints.cv"
-  description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
-  mainlanguage: en
-  languages:
-    - zh-TW
+  mainlanguage: 'en'
+  languages: ['zh-TW']
   languagelinks: navbar
   languagecodes:
     - name: en
       text: English
     - name: zh-TW
       text: 繁體中文
+  title-zh-TW: "sts.footprints.cv"
+  description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
 
 language:
   zh-TW:
