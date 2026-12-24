@@ -1,9 +1,54 @@
 ---
-title: "Post With Code"
+title: "When a Rule Travels: Chip Controls and the Adoption-Mode Question"
+description: "Reading this week's U.S. chip export bill and Taiwan remarks through Hypothesis 5, with links to Hypotheses 1 and 2."
 author: "Han-Teng Liao"
 date: "2026-12-22"
-categories: [code, analysis]
+categories: [signals, analysis]
 image: "image.jpg"
 ---
 
-This is a post with executable code.
+Two signals arrived in the same week. In Congress, a near-unanimous vote moved to write chip export controls into statute. In Florida and at Mar-a-Lago, the U.S. president described Taiwan-made chips as "made in China," a remark that Taipei rejected and that U.S. officials later said did not change policy. Read as headlines, these are two stories. Read through our hypotheses, they raise one question: how does a rule about chips actually reach the factory floor, and who can shape it along the way?
+
+The answer depends on the adoption mode. [Hypothesis 5](/hypotheses/hypothesis-5.qmd) argues that middle powers' influence depends on whether a standard enters supply chains through voluntary multilateral channels or through coercive unilateral ones. This week's signals fall mostly on the coercive side.
+
+## What happened
+
+The Export Controls Modernization Act of 2026 passed the House 331–0 on December 21, following unanimous Senate passage. It awaits the president's signature, with a January 1, 2027 deadline to sign or veto. According to [reporting by the New York Times](https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html), the bill would make controls statutory and create a presumption of denial for the top tier of AI processors bound for China. [Nikkei Asia](https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china) reports that less advanced chips would remain eligible for case-by-case licenses, provided U.S. domestic supply comes first and shipments to China stay under half of U.S. domestic volumes.
+
+Three further provisions matter for the supply chain. Exported AI data-center chips would need location-verification and anti-diversion features within a year. Chinese entities that access restricted chips remotely through overseas data centers would need licenses. And allies, notably the Netherlands and Japan, would get 150 days to align their restrictions on chipmaking tools or face U.S. extraterritorial controls on their equipment.
+
+Responses have diverged. [Taiwan's Ministry of Economic Affairs](https://enterpriseai.economictimes.indiatimes.com/news/industry/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-ministry/136972575) said local foundries will comply. The EU and Dutch officials criticized the bill, and [Beijing reportedly weighs rare-earth export bans](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) if the bill is signed.
+
+The remarks came first. After a dinner between the U.S. president and Chinese leader Xi Jinping, Beijing's Foreign Ministry said the U.S. did not support the views and actions of Taiwan's leader. [The U.S. State Department and Taiwan's Foreign Ministry rejected that account](https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi). Days later, at a press event with South Korean President Lee Jae Myung, the U.S. president said chips were "made in Taiwan, to be exact — they're made in China." [Taiwan's Foreign Ministry rejected the conflation](https://focustaiwan.tw/politics/202612190005), and U.S. officials said on background that the One China policy and export frameworks were unchanged. [DW](https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398) covered the exchange.
+
+## Why the adoption mode matters
+
+Governments announce principles, but principles shape supply chains only when they become standards or compliance requirements. The bill is a clear case of the coercive unilateral channel. Its force comes from market access and extraterritorial reach, not from agreement in a standards committee.
+
+[Hypothesis 5](/hypotheses/hypothesis-5.qmd) predicts that in this channel, middle powers' influence shifts away from the content of a rule and toward its implementation: certification methods, transition periods, exemptions, and audit procedures. The signals fit that prediction. Location verification within a year is a technical specification that will be defined during implementation. The 150-day window for allies is a transition period. The live questions for Taipei, Seoul, the Dutch government, and Tokyo are therefore less whether the rule exists than how compliance is defined, audited, and phased in. Taiwan's statement that its foundries will comply is consistent with this: compliance is the starting point, and the open question is its terms.
+
+## Reading the signals through H1 and H2
+
+[Hypothesis 1](/hypotheses/hypothesis-1.qmd) (the Ring-Fence Trap) argues that restricting access slows learning across chips, compute, and models. The statute matters here in a specific way. Restrictions set by executive order can be reversed by the next executive. A statute is harder to reverse, so it makes the ring-fence more credible and more durable. In the terms of H1's payoff matrix, the bill acts as a commitment device that locks a non-cooperative outcome in place. Once both sides expect restriction to persist, neither has reason to move first. The bill also narrows the room for the kind of transactional deal-making that the reporting describes.
+
+[Hypothesis 2](/hypotheses/hypothesis-2.qmd) (Middle-Power Bridging) depends on partners' voluntary participation. Taiwan is a test case. Its chips are sought by both blocs, which gives it bargaining power in principle. But the remarks show the cost of that position. Ambiguity about Taiwan's status gives Beijing material for its readouts, and it can be reinforced by Washington's own press remarks. A bridge needs each side to accept the hub. If one side treats Taiwan-made chips as Chinese-made in one forum and as Taiwanese in another, the participation constraint becomes harder to satisfy from both ends.
+
+The rare-earth signal from Beijing is H2's threat point in practice. If a rare-earth ban is China's alternative to the chip rules, its outside option is supply leverage, and the outside options of middle powers narrow accordingly.
+
+## Competing readings
+
+Three readings deserve weight. First, the bill may be partly a signal to domestic constituencies, and its implementing rules could soften it. If so, the real contest is in the rules, which supports H5 rather than undermining it. Second, the remarks may be noise, with rhetoric diverging from policy, as the State Department's clarification suggests. Third, allied resistance may be stronger than the bill assumes. If the Netherlands or Japan decline to align within 150 days, the extraterritorial threat becomes a test of enforcement. That is when H5's falsifier matters most: are middle-power influence patterns different between the coercive and voluntary channels?
+
+Source balance also matters. Beijing's account came through its foreign ministry and state media, while the U.S. State Department and Taiwan's Foreign Ministry disputed it. Read each account as a position, not a neutral record.
+
+## What would change the reading
+
+- Exemption and transition clauses in the final text, and which parties requested them.
+- Whether allied governments file comments on implementing rules.
+- Whether the reported rare-earth measures are carried out.
+- Whether the license conditions for less advanced chips hold in practice.
+- Whether cloud-access licensing is enforced.
+
+Each of these can be logged as evidence against a specific hypothesis. The goal of linking news to hypotheses is not to predict the next headline, but to decide in advance which evidence would change our view.
+
+*Related hypotheses: [H1](/hypotheses/hypothesis-1.qmd), [H2](/hypotheses/hypothesis-2.qmd), [H5](/hypotheses/hypothesis-5.qmd).*
