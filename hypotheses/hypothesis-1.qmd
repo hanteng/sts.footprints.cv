@@ -1,6 +1,44 @@
 ---
-title: "Hypothesis 1: Geographic Concentration"
-description: "Examining the geographic concentration of semiconductor value chains."
+title: "Hypothesis 1: The Ring-Fence Trap"
+description: "Re-shoring chip production inside national borders weakens the cross-border ties that yield learning depends on."
 date-modified: "2026-12-24"
 title-block-banner: true
+lang: en
 ---
+
+## In plain terms
+
+When a country insists that every step of chip making happens at home, it cuts itself off from partners. Chipmakers improve yield (the share of working chips on each wafer) largely by sharing lessons across firms, universities, and suppliers. This hypothesis says a fully domestic chain learns more slowly.
+
+## The claim
+
+Re-shoring AI and semiconductor stages strictly within national borders weakens the cross-border ties (talent, equipment, research consortia) on which yield learning and innovation pace depend.
+
+## Why it might hold
+
+1. **Specialization created shared gains.** Design software, lithography equipment, materials, fabrication, and assembly are concentrated in different places, and few countries hold every stage.
+2. **Learning works like a network.** Problems found in one fab get solved faster when engineers from several firms and countries compare results.
+3. **Ring-fencing raises the cost of each learning cycle.** A domestic-only chain has fewer partners to draw on, so improvements take longer and cost more.
+
+## Competing view
+
+Security planners may accept slower learning in exchange for control. A state can judge a secure but slower chain worth the cost. This hypothesis says the cost exists, not that it is always too high to pay.
+
+## Falsified if
+
+Ring-fenced capacity reaches target yields and cost parity within five years without drawing on foreign partner ties.
+
+## What to watch
+
+- Subsidy conditions that exclude foreign partners.
+- Exits from cross-border R&D consortia.
+- Yield and cost gaps between ring-fenced fabs and partner-linked fabs.
+
+## Key terms
+
+- **Yield:** the share of chips on a wafer that work.
+- **Yield learning:** gradual improvement in yield through accumulated experience.
+
+## Scenario link
+
+Axis 1 (great-power posture). Test it together with H2, because bridging only works if partners are allowed to cooperate.
