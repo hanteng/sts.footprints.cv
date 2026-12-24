@@ -1,6 +1,44 @@
 ---
-title: "Hypothesis 2: Supply Chain Dependencies"
-description: "Examining dependencies across semiconductor production networks."
+title: "Hypothesis 2: Middle-Power Bridging"
+description: "Middle-power hubs gain leverage by linking complementary nodes across rival blocs rather than aligning with one."
 date-modified: "2026-12-24"
 title-block-banner: true
+lang: en
 ---
+
+## In plain terms
+
+A bridge connects two networks that would otherwise have little contact. This hypothesis says that a middle-power hub that is useful to both sides of a rivalry can negotiate better terms than a hub tied to only one side.
+
+## The claim
+
+Middle-power hubs gain leverage by linking complementary nodes (equipment, packaging, materials, back-end assembly) across rival blocs rather than aligning with one.
+
+## Why it might hold
+
+1. **Irreplaceable nodes create options.** A hub that supplies something neither bloc can fully replace has a stronger bargaining position.
+2. **Options set the terms.** In bargaining, a party's leverage depends on what it can do if a deal fails. A bridge keeps more alternatives open than a single-bloc partner.
+3. **Domestic constraints shape deals.** Hubs negotiate with their own industries, legislatures, and publics as well as with foreign partners. Bridging can ease those domestic limits by keeping several markets open.
+
+## Competing view
+
+Bridging may be possible only because a great power allows it. Whether it persists depends on the great power's tolerance, which is why this hypothesis is linked to Axis 1. Bridges also cost something: running parallel relationships is expensive, and a hub that tries to serve both sides may lose the trust of each.
+
+## Falsified if
+
+Across comparable episodes, bridging hubs win no better terms in licensing, subsidy, or access deals than hubs aligned with one bloc.
+
+## What to watch
+
+- Pilot lines and R&D partnerships that exclude both superpowers.
+- Terms won in licensing and subsidy negotiations.
+- Signs that clustered industrial hubs are dispersing, which would weaken the bridge.
+
+## Key terms
+
+- **Node:** one stage of the value chain, such as lithography or packaging.
+- **Two-level game:** a negotiation in which a leader must satisfy both foreign partners and domestic groups.
+
+## Scenario link
+
+Axis 2 (middle-power role). Test it inside each scenario rather than in isolation, since its success depends on Axis 1.
