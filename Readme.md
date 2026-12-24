@@ -66,6 +66,18 @@ Output created: _site\index.html
 
 Output created: _site\index.html
 
+
+## Extra Attempt
+
+### hanteng/babelquarto instead
+```r
+> # Install pak if necessary
++ if (!requireNamespace("pak", quietly = TRUE)) {
++   install.packages("pak")
++ }
++ 
++ # Install your patched babelquarto fork
++ pak::pak("hanteng/babelquarto@main")
 ```
 
 ## Done
