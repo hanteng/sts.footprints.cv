@@ -25,9 +25,9 @@ title-block-banner: true
 
 How can evidence show how the AI `global value chain` (GVC) distributes power, value, and standards?
 
-### Six working hypotheses
+### Seven working hypotheses
 
-These six working hypotheses test how power, value, and standards flow through the AI technology stack. Each proposes one falsifiable core claim, lists the evidence that would refute it, and specifies the technology layer to which it applies.
+These seven working hypotheses test how power, value, and standards flow through the AI technology stack. Each proposes one falsifiable core claim, lists the evidence that would refute it, and specifies the technology layer to which it applies. H7 also tests how civic agency moderates the effects of the other hypotheses.
 
 ### Three technology layers
 
@@ -79,16 +79,25 @@ Common terms in AI technology:
 - `Hyperscaler`: a cloud provider running data centers at very large scale, typically requiring large amounts of power, water, and capital expenditure, and operating at both the compute and model-distribution layers.
 - `Falsifier`: an observable condition that would show a hypothesis is false.
 
+Terms used in social and institutional analysis:
+
+- `Quintuple Helix`: an innovation model that extends the Triple (academia, industry, government) and Quadruple Helix (adding civil society) by adding the natural environment as a fifth subsystem.
+- `Civic agency`: the capacity of media and civic organizations to hold decision-makers accountable. It is a continuous variable, not a binary regime label.
+- `Moderator`: a variable that changes the strength of the relationship between two other variables.
+- `Social license`: a local community's acceptance of a project, whether formal or informal.
+- `Latent opposition`: opposition that exists but is not visible, for example because it is suppressed or channeled into other forms.
+
 ### How the hypotheses connect
 
 | Hypothesis | Core question | Role in the scenarios |
 |---|---|---|
 | H1: 👑 `The Ring-Fence Trap` | Does restricting access slow learning rates at each layer? | Driver of great-power posture (Axis 1) |
 | H2: 🛡️ `Middle-Power Bridging` | Can middle powers serve rival blocs at once and win better bargaining outcomes? | Driver of middle-power role (Axis 2) |
-| H3: 🌐 `Environmental Limits` | Do power, water, and local consent limit the timing and location of expansion? | Constraint tested against all scenarios |
+| H3: 🌐 `Physical Limits` | Do power, water, cooling, and critical minerals limit the timing and location of expansion? | Constraint tested against all scenarios |
 | H4: 🔁 `The Redundancy Footprint` | Does capacity built twice for security reasons carry a higher environmental footprint per unit of useful output? | Outcome measure (externality) |
 | H5: 📜 `Norm Translation` | Do middle powers decide which principles become auditable standards? | Mechanism linking both axes |
 | H6: 📉 `The Diffusion Lag` | Does the diffusion lag of frontier capability shorten as the price per unit of capability falls? | Diffusion and threat-point test, cross-checked against H1 and H2 |
+| H7: 🧭 `Civic Agency and the Quintuple Helix` | Does local opposition delay or block expansion, and does the strength of that effect depend on civic agency? | Moderator of H2, H3, and H7; not a separate axis |
 
 Each row is a claim to test, not an established conclusion.
 
@@ -99,5 +108,6 @@ These hypotheses can be tested empirically across scenarios and units of analysi
 - Hasty generalization across industries or countries tends to become vague, so the scope, specificity, and validity of the evidence matter for keeping each claim falsifiable.
 - Participants in a `global value chain` invest resources and receive returns, which is their `payoff`. Game theory can capture how each actor weighs the benefits of AI technology itself against the spillover dividends and costs.
 - The strategies, policies, and positions of particular governments or corporate groups, along with their past and present actions, change over time. Overall, they can still be treated as actors' "posture" and analyzed concretely through their "situational awareness." This generalization holds during the study period. If policy shifts clearly, the posture must be reset.
+- Civic agency is a multi-indicator continuous variable, not a binary regime label. Regime type is at most a proxy for it. It is kept separate from great-power posture, so identity is not confused with behavior.
 - H4 and H6 measure different variables (environmental footprint, versus price per capability or diffusion lag). They are comparable only within the same research scope and should not be read as direct rival predictions. The diffusion-lag and price-per-capability measures for H6 are defined. Future research must specify data sources and verifiable methods.
 - The classification of middle powers is a working definition. Specific regional alliances, industrial corridors, and national strategies stay off this page until explicit sources are available.
