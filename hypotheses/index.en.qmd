@@ -95,7 +95,7 @@ Terms used in social and institutional analysis:
 | H2: 🛡️ `Middle-Power Bridging` | Can middle powers serve rival blocs at once and win better bargaining outcomes? | Driver of middle-power role (Axis 2) |
 | H3: 🌐 `Physical Limits` | Do power, water, cooling, and critical minerals limit the timing and location of expansion? | Constraint tested against all scenarios |
 | H4: 🔁 `The Redundancy Footprint` | Does capacity built twice for security reasons carry a higher environmental footprint per unit of useful output? | Outcome measure (externality) |
-| H5: 📜 `Norm Translation` | Do middle powers decide which principles become auditable standards? | Mechanism linking both axes |
+| H5: 📜 `Norm Translation by Adoption Mode` | Does the middle-power role in translating norms depend on whether adoption is voluntary multilateral or coercive unilateral? | Mechanism linking both axes |
 | H6: 📉 `The Diffusion Lag` | Does the diffusion lag of frontier capability shorten as the price per unit of capability falls? | Diffusion and threat-point test, cross-checked against H1 and H2 |
 | H7: 🧭 `Civic Agency and Development Trajectories` | How does civic agency shape the path a project follows locally, and does that path affect whether adoption and adaptation last? | Moderator of H2, H3, and H7 (not a separate axis) |
 

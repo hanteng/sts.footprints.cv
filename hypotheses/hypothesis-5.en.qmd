@@ -1,6 +1,6 @@
 ---
-title: "Hypothesis 5: Norm Translation"
-description: "Clashes between sovereignty norms and GVC interoperability norms are settled by which norms middle powers turn into auditable standards."
+title: "Hypothesis 5: Norm Translation by Adoption Mode"
+description: "The role middle powers play in translating norms into standards depends on whether adoption is voluntary and multilateral or coercive and unilateral."
 date-modified: "2026-12-24"
 title-block-banner: true
 lang: en
@@ -8,37 +8,75 @@ lang: en
 
 ## In plain terms
 
-Governments announce rules, but those rules only shape supply chains once they are written into technical standards that auditors can check. This hypothesis says middle powers often decide which principles survive that translation.
+Governments announce principles, but those principles shape supply chains only once they become technical standards or compliance requirements. The same principle can travel two routes. In one, firms adopt a standard voluntarily through a multilateral committee because it works for them. In the other, a great power makes similar requirements a condition of market access, and firms comply to keep selling there. On the first route, middle powers can shape what the standard says. On the second, their influence mostly shows up in how the rule is implemented.
 
 ## The claim
 
-The outcome of clashes between sovereignty norms and GVC interoperability norms depends on which norms middle powers convert into auditable technical standards.
+Middle powers' influence over norm translation depends on the adoption mode. In voluntary multilateral standard-setting, middle-power drafts shape the content of final standards (scope, measurement, and enforcement clauses) beyond their share of participation. Under unilateral coercive compliance, their influence shifts to implementation: how requirements are certified, audited, and applied locally.
+
+| Adoption mode | Who sets content | Adoption mechanism | Expected middle-power role |
+|---|---|---|---|
+| Voluntary multilateral | Consensus committees | Firms adopt by choice | Content: scope, measurement, enforcement |
+| Hybrid (buyer-specified) | A purchaser sets specifications by contract | De facto compulsion | Limited content; mainly execution and adjustment |
+| Coercive unilateral | One great power's rules | Obligation as a condition of market access | Implementation: certification methods, transition periods, exemptions |
 
 ## Why it might hold
 
-1. **Standards are the working layer.** Firms comply with certification schemes and technical specifications, not with broad declarations.
-2. **Middle powers host the venues.** Standards bodies, testing labs, and certification agencies in middle-power hubs give those countries a say in what gets written.
-3. **Translation adds choices.** Each step from principle to standard involves decisions about scope, measurement, and enforcement.
+1. **Voluntary multilateral venues reward proposals that are technically sound and broadly acceptable.** Middle powers often host these venues and can draft from a neutral position.
+2. **Coercive unilateral rules leave little room for content negotiation, but implementation details remain open.** Exemptions, transition periods, and certification procedures are where middle powers can still exert influence.
+3. **Regulated parties have an incentive to shape implementation to reduce compliance cost.** Even when the rule's content is fixed, this is a bargaining channel.
+
+## The game-theoretic link
+
+Voluntary adoption must satisfy each actor's participation constraint: joining must yield at least as much payoff as staying out. Coercive compliance changes the threat point of non-compliant actors, pushing them to participate. Multilateral standards are coordination games in which actors jointly select an equilibrium. Unilateral rules impose a payoff structure that the middle power does not co-select. The same principle can therefore produce different translation roles.
 
 ## Competing view
 
-Great powers may write the standards directly and leave middle powers as passive adopters. In that case, the translation step adds little. This hypothesis depends on that step being real and consequential.
+- **Coercion dominates in practice.** When market access is at stake, firms adopt even nominally voluntary standards. The "voluntary" label can hide de facto compulsion.
+- **Great powers draft directly.** Even in multilateral venues, a great power may dominate the drafting, leaving middle-power contributions limited.
+- **Implementation is trivial.** Middle powers may only adapt to rules set elsewhere, with no leverage over outcomes.
 
 ## Falsified if
 
-Standards outcomes track great-power norms directly, with no observable middle-power translation step between them.
+Either of the following shows the claim is false:
+
+- (a) In voluntary multilateral venues, after controlling for committee participation structure and sponsor market share, middle-power drafts contribute to final standard content no more than their share of participation predicts.
+- (b) After controlling for sponsor market share and technical maturity, middle powers' influence is no different between voluntary and coercive channels.
+
+## Measurement
+
+- **Adoption-mode coding (document by document, rules fixed in advance):** voluntary means a consensus standard not referenced in any binding rule; coercive means referenced in export controls, procurement rules, or market-access conditions; hybrid means specified by a buyer through contract. Hybrid cases are reported separately.
+- **Content contribution:** the share of final scope, measurement, and enforcement clauses traceable to each party's drafts, determined from revision and editorial records.
+- **Baseline:** each party's share of participation in the committee.
+- **Implementation influence (coercive channel):** the number and nature of exemptions, transition periods, and certification-scheme changes traceable to middle-power submissions.
+- **Controls:** sponsor market share and technical maturity of the topic.
+- **Candidate sources:** public drafts and revision histories from international standards bodies, checked for openness and access terms before use.
 
 ## What to watch
 
-- Standards-body submissions from middle-power hubs.
-- Certification regimes and their adoption by suppliers.
-- Harmonization or divergence in regulatory text across jurisdictions.
+- Draft revision histories and editorial changes, especially to scope, measurement, and enforcement clauses.
+- Regulations that reference standards, which show how binding incorporation works.
+- Exemption and transition clauses.
+- Supplier adoption of certification schemes after a standard is published.
+- Benchmarks published by evaluation institutes, and how widely they are used.
 
 ## Key terms
 
+- **Norm:** a principle declared by a society or government, such as a sovereignty or interoperability requirement.
+- **Norm translation:** the process of converting a declared principle into an auditable, measurable technical standard or compliance requirement.
+- **Adoption mode:** the route by which a standard or rule enters supply chains, whether voluntary, hybrid, or coercive.
+- **Voluntary participation:** actors decide for themselves whether to adopt or join, free of compulsion.
+- **Multilateralism:** governance through negotiation and joint rule-making among several parties.
+- **Unilateralism:** a single state setting rules on its own, which may be enforced with extraterritorial reach.
+- **Coercive compliance:** compelling actors to follow a rule through market access, procurement, or sanctions.
+- **Participation constraint:** the condition that joining an arrangement yields at least as much payoff as staying out.
 - **Interoperability:** the ability of systems or products from different sources to work together.
+- **Standards body:** an organization, or its committee, that develops and publishes technical standards.
 - **Certification:** a formal check that a product or process meets a specified standard.
+- **Evaluation benchmark:** a standardized test of a model's capabilities or risks.
+
+Full definitions are in the glossary on the Hypotheses index page.
 
 ## Scenario link
 
-Mechanism linking both axes. If later you want eight scenarios instead of four, this is the candidate third axis.
+Adoption mode is where the two axes meet. Great-power posture may determine which mode is used (coercive unilateral under ring-fencing, voluntary multilateral under engagement), and middle-power role determines how translation proceeds within each mode. This makes H5 the mechanism linking both axes.
