@@ -35,11 +35,15 @@ Bridging is fully available only when both great powers engage. When one ring-fe
 
 Engage–engage and ring-fence–ring-fence are the only stable rows. From engage–engage, if great power A alone switches to ring-fencing, its payoff falls from 4 to 3, so it does not switch. From ring-fence–ring-fence, if A alone switches to engaging, its payoff falls from 3 to 2, so it stays put. The two mixed rows are unstable, because one great power gains by changing its choice.
 
-This is a stag hunt. Both stable outcomes exist, and engagement pays more for everyone. The trap is that ring-fencing is also stable, even though it is worse for all. Once both sides expect ring-fencing, neither gains by moving first. If great power A values security so highly that it prefers ring-fencing even when every group could bridge, then engage–engage stops being an equilibrium.
+This is a stag hunt. Both stable outcomes exist, and engagement pays more for everyone. The trap is that ring-fencing is also stable, even though it is worse for all. Once both sides expect ring-fencing, neither gains by moving first.
+
+## Learning losses and the matrix
+
+The payoffs above do not include learning rates. If the learning loss from restriction is subtracted from each great power's payoff, the condition for ring-fencing to remain an equilibrium changes: the great power's weight on security must exceed its learning loss. The learning claim and the ring-fence trap are therefore two sides of one trade-off. If learning losses are small, a security premium is enough to explain ring-fencing. If they are large, ring-fencing needs a stronger security case to persist.
 
 ## Competing view
 
-- **Efficiency substitution.** Smaller models, distillation, and sparse architectures can offset hardware restrictions. If efficiency keeps pace with restriction, the learning slowdown is smaller than the claim suggests.
+- **Efficiency substitution.** Smaller models, distillation, and sparse architectures can offset hardware restrictions. If efficiency keeps pace with restriction, the learning loss is smaller than the claim suggests.
 - **Security premium.** A great power may judge a secure but slower chain worth the cost. In the table, this means it keeps ring-fencing even when engagement would pay more for everyone.
 
 ## Falsified if
@@ -51,6 +55,15 @@ Restricted actors reach comparable frontier capability at comparable cost and ti
 - Subsidy or export conditions that exclude foreign partners.
 - Exits from cross-border research consortia.
 - Gaps in yield, cluster utilization, or training efficiency between restricted and unrestricted actors.
+
+## Key terms
+
+- **Payoff:** the utility an actor receives from an outcome, including security and standing, not only money.
+- **Ordinal payoff:** a ranking of outcomes from best to worst that does not measure how far apart they are.
+- **Equilibrium:** a set of choices in which no actor gains by changing its choice alone.
+- **Stag hunt:** a coordination game in which mutual cooperation pays most, but acting alone is risky.
+- **Learning rate:** how quickly a process improves with accumulated experience.
+- **Yield:** the share of chips on a wafer that work.
 
 Full definitions are in the glossary on the Hypotheses index page.
 
