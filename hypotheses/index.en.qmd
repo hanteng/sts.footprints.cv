@@ -97,7 +97,7 @@ Terms used in social and institutional analysis:
 | H4: 🔁 `The Redundancy Footprint` | Does capacity built twice for security reasons carry a higher environmental footprint per unit of useful output? | Outcome measure (externality) |
 | H5: 📜 `Norm Translation` | Do middle powers decide which principles become auditable standards? | Mechanism linking both axes |
 | H6: 📉 `The Diffusion Lag` | Does the diffusion lag of frontier capability shorten as the price per unit of capability falls? | Diffusion and threat-point test, cross-checked against H1 and H2 |
-| H7: 🧭 `Civic Agency and the Quintuple Helix` | Does local opposition delay or block expansion, and does the strength of that effect depend on civic agency? | Moderator of H2, H3, and H7; not a separate axis |
+| H7: 🧭 `Civic Agency and Development Trajectories` | How does civic agency shape the path a project follows locally, and does that path affect whether adoption and adaptation last? | Moderator of H2, H3, and H7 (not a separate axis) |
 
 Each row is a claim to test, not an established conclusion.
 

@@ -4,7 +4,7 @@ description: "工作假說：AI 的全球價值鏈足跡"
 lang: zh-TW
 listing:
   contents:
-    - "hypothesis-?.zh.qmd"
+    - "hypothesis-?.qmd"
   sort: "title asc"
   type: table
   fields: [title, description, date-modified]
@@ -97,7 +97,7 @@ AI 技術的常見術語如下：
 | H4：🔁 `冗餘足跡`（The Redundancy Footprint） | 為安全理由而重複建置的產能，每單位有效產出的環境足跡是否較高？ | 結果指標（外部性） |
 | H5：📜 `規範轉譯`（Norm Translation） | 中等強國是否決定哪些原則能轉化為可稽核的標準？ | 連結兩大軸線的機制 |
 | H6：📉 `擴散時滯`（The Diffusion Lag） | 前沿能力的擴散時滯，是否隨每單位能力價格下降而縮短？ | 與 H1、H2 對照的擴散與威脅點檢驗 |
-| H7：🧭 `五重螺旋與公民能動性`（Civic Agency and the Quintuple Helix） | 地方反對是否延遲或阻擋擴張，且其效果強度是否取決於公民能動性？ | 調節變數，調節 H2、H3 與 H7 的效果；不列為獨立軸線 |
+| H7：🧭 `公民能動性與發展路徑`（Civic Agency and Development Trajectories） | 公民能動性如何塑造計畫在地方的發展路徑，而路徑是否影響採納與調適能否持續？ | 調節變數，調節 H2、H3 與 H7 的效果（非獨立軸線） |
 
 表格中每一列都是待檢驗的主張，而非既定結論。
 

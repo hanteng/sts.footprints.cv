@@ -36,8 +36,8 @@ title-block-banner: true
 
 ## 關鍵術語
 
-- **電網併網（Grid interconnection）：** 讓設施能夠從外部大型電力網絡取電的實體連接機制。
-- **隱含碳（Embodied carbon）：** 製造一項產品過程中（涵蓋原料開採與生產製造）所排放的溫室氣體總量。
+- **電網併網（Grid interconnection）** ：讓設施能夠從外部大型電力網絡取電的實體連接機制。
+- **隱含碳（Embodied carbon）** ：製造一項產品過程中（涵蓋原料開採與生產製造）所排放的溫室氣體總量。
 
 ## 情境連結
 

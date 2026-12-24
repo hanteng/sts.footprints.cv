@@ -36,8 +36,8 @@ title-block-banner: true
 
 ## 關鍵術語
 
-- **互通性（Interoperability）：** 來自不同來源的系統或產品能夠彼此協同運作的能力。
-- **驗證（Certification）：** 正式檢驗一項產品或流程是否符合特定標準的程序。
+- **互通性（Interoperability）** ：來自不同來源的系統或產品能夠彼此協同運作的能力。
+- **驗證（Certification）** ：正式檢驗一項產品或流程是否符合特定標準的程序。
 
 ## 情境連結
 

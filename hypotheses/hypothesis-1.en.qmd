@@ -1,6 +1,6 @@
 ---
 title: "Hypothesis 1: The Ring-Fence Trap"
-description: "Re-shoring chip production inside national borders weakens the cross-border ties that yield learning depends on."
+description: "Restricting access to chips, compute, or models slows the learning rate at that layer and in the layers that depend on it."
 date-modified: "2026-12-24"
 title-block-banner: true
 lang: en
@@ -8,37 +8,52 @@ lang: en
 
 ## In plain terms
 
-When a country insists that every step of chip making happens at home, it cuts itself off from partners. Chipmakers improve yield (the share of working chips on each wafer) largely by sharing lessons across firms, universities, and suppliers. This hypothesis says a fully domestic chain learns more slowly.
+AI and chips are produced through a highly specialized, layered division of labor. Design software, lithography equipment, materials, fabrication, packaging, data centers, and models are concentrated in different places, and few countries hold every link. When a great power cuts rivals off from one link, the cut-off side often learns more slowly, because it loses partners, suppliers, and shared experience. This hypothesis tests whether that slowdown holds across chips, compute, and frontier models.
 
 ## The claim
 
-Re-shoring AI and semiconductor stages strictly within national borders weakens the cross-border ties (talent, equipment, research consortia) on which yield learning and innovation pace depend.
+Restricting access to an input (chips, compute, or model weights and APIs) slows the learning rate at that layer and in the layers that depend on it.
 
 ## Why it might hold
 
-1. **Specialization created shared gains.** Design software, lithography equipment, materials, fabrication, and assembly are concentrated in different places, and few countries hold every stage.
-2. **Learning works like a network.** Problems found in one fab get solved faster when engineers from several firms and countries compare results.
-3. **Ring-fencing raises the cost of each learning cycle.** A domestic-only chain has fewer partners to draw on, so improvements take longer and cost more.
+1. **Specialization creates shared gains.** Each link performs best when it draws on the others.
+2. **Learning works like a network.** Problems found in one fab or cluster are solved faster when engineers from several firms and countries compare results.
+3. **Restriction raises the cost of each learning cycle.** A bloc-limited chain has fewer partners, so improvements take longer and cost more.
+
+## The strategic structure
+
+Two great powers, A and B, each either ring-fence (restrict access to their part of the chain) or engage (allow cooperation). Three middle-power groups, A, B, and C, each either align with one great power or bridge both. Each cell shows one actor's payoff on an ordinal scale, where 4 is best. Middle-power payoffs assume each group picks its best available option. The values are illustrative assumptions to test, not measurements.
+
+| Posture (A, B) | Great power A | Great power B | Middle-power group A | Middle-power group B | Middle-power group C |
+|---|---|---|---|---|---|
+| Engage, engage | 4 | 4 | 4 | 4 | 4 |
+| Ring-fence, engage | 3 | 2 | 3 | 2 | 2 |
+| Engage, ring-fence | 2 | 3 | 2 | 3 | 2 |
+| Ring-fence, ring-fence | 3 | 3 | 2 | 2 | 1 |
+
+Bridging is fully available only when both great powers engage. When one ring-fences, groups near it align with it, and the others bridge on reduced terms. When both ring-fence, bridging is blocked and every group must align. Group C has no natural patron and gets the lowest payoff in that case.
+
+Engage–engage and ring-fence–ring-fence are the only stable rows. From engage–engage, if great power A alone switches to ring-fencing, its payoff falls from 4 to 3, so it does not switch. From ring-fence–ring-fence, if A alone switches to engaging, its payoff falls from 3 to 2, so it stays put. The two mixed rows are unstable, because one great power gains by changing its choice.
+
+This is a stag hunt. Both stable outcomes exist, and engagement pays more for everyone. The trap is that ring-fencing is also stable, even though it is worse for all. Once both sides expect ring-fencing, neither gains by moving first. If great power A values security so highly that it prefers ring-fencing even when every group could bridge, then engage–engage stops being an equilibrium.
 
 ## Competing view
 
-Security planners may accept slower learning in exchange for control. A state can judge a secure but slower chain worth the cost. This hypothesis says the cost exists, not that it is always too high to pay.
+- **Efficiency substitution.** Smaller models, distillation, and sparse architectures can offset hardware restrictions. If efficiency keeps pace with restriction, the learning slowdown is smaller than the claim suggests.
+- **Security premium.** A great power may judge a secure but slower chain worth the cost. In the table, this means it keeps ring-fencing even when engagement would pay more for everyone.
 
 ## Falsified if
 
-Ring-fenced capacity reaches target yields and cost parity within five years without drawing on foreign partner ties.
+Restricted actors reach comparable frontier capability at comparable cost and time, with no slowdown in learning rate per unit of input, within the review window.
 
 ## What to watch
 
-- Subsidy conditions that exclude foreign partners.
-- Exits from cross-border R&D consortia.
-- Yield and cost gaps between ring-fenced fabs and partner-linked fabs.
+- Subsidy or export conditions that exclude foreign partners.
+- Exits from cross-border research consortia.
+- Gaps in yield, cluster utilization, or training efficiency between restricted and unrestricted actors.
 
-## Key terms
-
-- **Yield:** the share of chips on a wafer that work.
-- **Yield learning:** gradual improvement in yield through accumulated experience.
+Full definitions are in the glossary on the Hypotheses index page.
 
 ## Scenario link
 
-Axis 1 (great-power posture). Test it together with H2, because bridging only works if partners are allowed to cooperate.
+Axis 1 (great-power posture). Test it together with H2, since bridging depends on whether great powers allow partners to cooperate.
