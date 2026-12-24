@@ -1,6 +1,6 @@
 ---
 title: "假說二：中等強國橋接"
-description: "中等強國能否同時服務對立陣營，並取得更好的談判結果。"
+description: "中等強國透過在晶片、運算及模型層級託管服務敵對陣營的節點，藉此獲取籌碼。"
 date-modified: "2026-12-24"
 title-block-banner: true
 lang: zh-TW
