@@ -1,0 +1,47 @@
+---
+title: "Hypothesis 4: The Duplication Penalty"
+description: "Parallel capacity built for security reasons carries a higher environmental cost per unit of compute."
+date-modified: "2026-12-24"
+title-block-banner: true
+lang: en
+---
+
+## In plain terms
+
+If each bloc builds its own fabs and data centers, each facility may run below full capacity, and the total materials and energy used rise. This hypothesis tests whether duplication makes each chip more costly in environmental terms.
+
+## The claim
+
+Parallel fabrication and compute capacity built for security reasons carries higher embodied carbon, water use, and energy per unit of compute than consolidated supply chains.
+
+## Why it might hold
+
+1. **Lower utilization.** Smaller duplicated plants spread fixed costs over fewer chips, so each chip carries more embodied impact.
+2. **Redundant construction.** Building similar facilities twice repeats the materials and energy spent on construction.
+3. **Longer, less efficient logistics or less shared infrastructure** can add to the total, depending on the case.
+
+## Competing view
+
+Duplication can shorten supply routes and place production closer to end markets, which may cut transport emissions. Newer, more efficient process nodes may also offset the penalty. The net effect is an empirical question.
+
+## Moderator to test, not assume
+
+Shared eco-design standards may narrow the gap. Whether they do is part of what this hypothesis tests.
+
+## Falsified if
+
+Duplicated capacity shows no higher per-unit footprint than consolidated capacity, after controlling for process node generation and manufacturing type.
+
+## What to watch
+
+- Embodied-carbon disclosures across rival supply chains.
+- Uptake of shared product passports (standardized digital records of a product's environmental data).
+
+## Key terms
+
+- **Process node:** a generation of chip manufacturing technology, usually named by its feature size.
+- **Utilization:** the share of a facility's capacity actually in use.
+
+## Scenario link
+
+Outcome indicator. It measures what each scenario costs rather than driving the scenario.

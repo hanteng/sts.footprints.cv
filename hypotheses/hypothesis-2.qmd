@@ -1,44 +1,45 @@
 ---
-title: "Hypothesis 2: Middle-Power Bridging"
-description: "Middle-power hubs gain leverage by linking complementary nodes across rival blocs rather than aligning with one."
+title: "假說 2：中等強國的橋接角色（Middle-Power Bridging）"
+description: "中等強國樞紐透過連結競爭陣營之間的互補節點，而非選邊站隊，來獲取談判籌碼。"
 date-modified: "2026-12-24"
 title-block-banner: true
-lang: en
+
 ---
 
-## In plain terms
+## 白話說明
 
-A bridge connects two networks that would otherwise have little contact. This hypothesis says that a middle-power hub that is useful to both sides of a rivalry can negotiate better terms than a hub tied to only one side.
+橋樑的功能在於連結兩個原本幾乎沒有往來的網絡。本假說主張：在強權競逐之中，若一個中等強國樞紐能同時對雙方發揮價值，它所能談到的條件，將優於只綁定單一陣營的樞紐。
 
-## The claim
+## 核心主張
 
-Middle-power hubs gain leverage by linking complementary nodes (equipment, packaging, materials, back-end assembly) across rival blocs rather than aligning with one.
+中等強國樞紐透過連結競爭陣營之間的互補節點（設備、封裝、材料、後段組裝），而非單純向某一方靠攏，藉此獲取談判籌碼。
 
-## Why it might hold
+## 成立理由
 
-1. **Irreplaceable nodes create options.** A hub that supplies something neither bloc can fully replace has a stronger bargaining position.
-2. **Options set the terms.** In bargaining, a party's leverage depends on what it can do if a deal fails. A bridge keeps more alternatives open than a single-bloc partner.
-3. **Domestic constraints shape deals.** Hubs negotiate with their own industries, legislatures, and publics as well as with foreign partners. Bridging can ease those domestic limits by keeping several markets open.
+1. **不可替代的節點創造選擇權。** 若某個樞紐所供應的項目是任何一方陣營都無法完全取代的，該樞紐便能擁有更強勢的議價地位。
+2. **替代選項決定談判條件。** 在談判中，一方的籌碼取決於談判破局時該方還有哪些退路。相較於單一陣營的夥伴，扮演橋接角色的樞紐能保留更多替代選項。
+3. **國內限制形塑對外協議。** 樞紐在對外談判的同時，也必須面對本國產業、立法機關與公眾的壓力。透過維持多個市場的開放，橋接策略有助於緩解這些國內限制。
 
-## Competing view
+## 競爭觀點
 
-Bridging may be possible only because a great power allows it. Whether it persists depends on the great power's tolerance, which is why this hypothesis is linked to Axis 1. Bridges also cost something: running parallel relationships is expensive, and a hub that tries to serve both sides may lose the trust of each.
+橋接之所以可行，或許僅是因為強權暫時容許其存在。這套模式能否延續，取決於強權的容忍度，這也是本假說與軸線一緊密相連的原因。此外，維持橋樑也需要付出代價：同時維繫雙邊平行關係的成本高昂，而試圖左右逢源的樞紐，最終也可能同時失去雙方的信任。
 
-## Falsified if
+## 證偽條件
 
-Across comparable episodes, bridging hubs win no better terms in licensing, subsidy, or access deals than hubs aligned with one bloc.
+在可資比較的案例中，採取橋接策略的樞紐在技術授權、補貼或市場准入協議中所爭取到的條件，並不優於單純結盟單一陣營的樞紐。
 
-## What to watch
+## 觀察指標
 
-- Pilot lines and R&D partnerships that exclude both superpowers.
-- Terms won in licensing and subsidy negotiations.
-- Signs that clustered industrial hubs are dispersing, which would weaken the bridge.
+- 排除兩大超級強權參與的試產線與研發夥伴關係。
+- 在技術授權與補貼談判中所贏得的條件。
+- 聚落型產業樞紐出現分散外移的跡象（這將削弱橋接能力）。
 
-## Key terms
+## 關鍵術語
 
-- **Node:** one stage of the value chain, such as lithography or packaging.
-- **Two-level game:** a negotiation in which a leader must satisfy both foreign partners and domestic groups.
+- **節點（Node）：** 價值鏈中的單一環節，例如微影技術或封裝。
+- **雙層賽局（Two-level game）：** 領導人必須同時滿足外國夥伴與國內群體需求的談判架構。
 
-## Scenario link
+## 情境連結
 
-Axis 2 (middle-power role). Test it inside each scenario rather than in isolation, since its success depends on Axis 1.
+軸線二（中等強國角色）。由於橋接能否成功取決於軸線一的動態，本假說必須放在各個具體情境中進行檢驗，而非孤立看待。
+

@@ -1,47 +1,47 @@
 ---
-title: "Hypothesis 4: The Duplication Penalty"
-description: "Parallel capacity built for security reasons carries a higher environmental cost per unit of compute."
+title: "假說 4：重複建設代價（The Duplication Penalty）"
+description: "基於安全考量而建置的平行產能，會使每單位算力承擔更高的環境成本。"
 date-modified: "2026-12-24"
 title-block-banner: true
-lang: en
+
 ---
 
-## In plain terms
+## 白話說明
 
-If each bloc builds its own fabs and data centers, each facility may run below full capacity, and the total materials and energy used rise. This hypothesis tests whether duplication makes each chip more costly in environmental terms.
+如果每個陣營都各自興建自己的晶圓廠與資料中心，每座設施都可能面臨產能利用率不足的問題，進而推高整體耗用的材料與能源。本假說旨在檢驗：重複建設是否會讓每顆晶片在環境層面付出更高的代價。
 
-## The claim
+## 核心主張
 
-Parallel fabrication and compute capacity built for security reasons carries higher embodied carbon, water use, and energy per unit of compute than consolidated supply chains.
+相較於高度整合的供應鏈，基於安全考量而建置的平行晶圓製造與算力設施，會使每單位算力承擔更高的隱含碳、水資源消耗與能源成本。
 
-## Why it might hold
+## 成立理由
 
-1. **Lower utilization.** Smaller duplicated plants spread fixed costs over fewer chips, so each chip carries more embodied impact.
-2. **Redundant construction.** Building similar facilities twice repeats the materials and energy spent on construction.
-3. **Longer, less efficient logistics or less shared infrastructure** can add to the total, depending on the case.
+1. **較低的產能利用率。** 規模較小的重複性廠房將固定成本分攤在較少的晶片上，導致每顆晶片承擔更高的隱含環境衝擊。
+2. **冗餘的營建耗費。** 重複興建同類型設施，等於在廠房建設階段重複耗費建材與能源。
+3. **更長、效率更低的物流路徑，或缺乏共享基礎設施**，視具體情況而定，也可能進一步推高整體消耗總量。
 
-## Competing view
+## 競爭觀點
 
-Duplication can shorten supply routes and place production closer to end markets, which may cut transport emissions. Newer, more efficient process nodes may also offset the penalty. The net effect is an empirical question.
+重複建設能縮短供應路徑，並使生產更貼近終端市場，進而可能減少運輸過程的碳排放。此外，更先進、能源效率更高的製程節點，也可能抵銷部分代價。最終的淨效應仍是一個有待實證檢驗的問題。
 
-## Moderator to test, not assume
+## 待檢驗的調節變數（非預設立場）
 
-Shared eco-design standards may narrow the gap. Whether they do is part of what this hypothesis tests.
+共通的生態設計（eco-design）標準或許能縮小這項差距。這些標準是否真能發揮作用，正是本假說要檢驗的一環。
 
-## Falsified if
+## 證偽條件
 
-Duplicated capacity shows no higher per-unit footprint than consolidated capacity, after controlling for process node generation and manufacturing type.
+在控制製程節點世代與製造類型等變數後，若重複建置的產能並未呈現比整合型產能更高的單位環境足跡，則本假說即被證偽。
 
-## What to watch
+## 觀察指標
 
-- Embodied-carbon disclosures across rival supply chains.
-- Uptake of shared product passports (standardized digital records of a product's environmental data).
+- 競爭供應鏈各自的隱含碳（embodied-carbon）資訊揭露。
+- 共通產品護照（即記錄產品環境數據的標準化數位檔案）的採用率。
 
-## Key terms
+## 關鍵術語
 
-- **Process node:** a generation of chip manufacturing technology, usually named by its feature size.
-- **Utilization:** the share of a facility's capacity actually in use.
+- **製程節點（Process node）：** 晶片製造技術的世代劃分，通常以電晶體的特徵尺寸來命名。
+- **產能利用率（Utilization）：** 設施實際投入運作的產能佔其總產能的比例。
 
-## Scenario link
+## 情境連結
 
-Outcome indicator. It measures what each scenario costs rather than driving the scenario.
+結果衡量指標（Outcome indicator）。它用於衡量每種情境所付出的代價，而非驅動情境演變的原因。

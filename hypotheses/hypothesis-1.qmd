@@ -1,44 +1,44 @@
 ---
-title: "Hypothesis 1: The Ring-Fence Trap"
-description: "Re-shoring chip production inside national borders weakens the cross-border ties that yield learning depends on."
+title: "假說 1：圍籬陷阱（The Ring-Fence Trap）"
+description: "將晶片生產回流至國境之內，會削弱良率學習所仰賴的跨境連結。"
 date-modified: "2026-12-24"
 title-block-banner: true
-lang: en
+
 ---
 
-## In plain terms
+## 白話說明
 
-When a country insists that every step of chip making happens at home, it cuts itself off from partners. Chipmakers improve yield (the share of working chips on each wafer) largely by sharing lessons across firms, universities, and suppliers. This hypothesis says a fully domestic chain learns more slowly.
+當一個國家堅持晶片製造的每個環節都必須在國內完成時，便等於切斷了與外部夥伴的連結。晶片製造商之所以能提升良率（每片晶圓上可正常運作的晶片比例），很大程度上仰賴企業、大學與供應商之間的經驗交流。本假說主張：完全本土化的供應鏈，其學習速度會比較慢。
 
-## The claim
+## 核心主張
 
-Re-shoring AI and semiconductor stages strictly within national borders weakens the cross-border ties (talent, equipment, research consortia) on which yield learning and innovation pace depend.
+嚴格將 AI 與半導體製造階段回流至國境之內，會削弱良率學習與創新速度所仰賴的跨境連結（包括人才、設備與研發聯盟）。
 
-## Why it might hold
+## 成立理由
 
-1. **Specialization created shared gains.** Design software, lithography equipment, materials, fabrication, and assembly are concentrated in different places, and few countries hold every stage.
-2. **Learning works like a network.** Problems found in one fab get solved faster when engineers from several firms and countries compare results.
-3. **Ring-fencing raises the cost of each learning cycle.** A domestic-only chain has fewer partners to draw on, so improvements take longer and cost more.
+1. **專業分工創造了共享利益。** 設計軟體、微影設備、材料、晶圓製造與封裝測試分別集中在不同地區，幾乎沒有任何國家能獨自掌握所有環節。
+2. **學習以網絡形式運作。** 當來自不同企業與國家的工程師相互比對實驗結果時，單一晶圓廠發現的問題就能更快獲得解決。
+3. **圍籬化墊高了每次學習循環的成本。** 純本土供應鏈能借重的合作夥伴較少，因此技術改進耗時更長、成本也更高。
 
-## Competing view
+## 競爭觀點
 
-Security planners may accept slower learning in exchange for control. A state can judge a secure but slower chain worth the cost. This hypothesis says the cost exists, not that it is always too high to pay.
+國安規劃者或許願意以較慢的學習速度換取自主控制權。一個國家可能評估：一條安全但推進較慢的供應鏈，仍值得付出代價。本假說指出這項代價確實存在，而非主張這項代價永遠高到無法承受。
 
-## Falsified if
+## 證偽條件
 
-Ring-fenced capacity reaches target yields and cost parity within five years without drawing on foreign partner ties.
+若受到圍籬保護的產能無需仰賴外國夥伴連結，便能在五年內達成目標良率並實現成本平價（cost parity），則本假說即被證偽。
 
-## What to watch
+## 觀察指標
 
-- Subsidy conditions that exclude foreign partners.
-- Exits from cross-border R&D consortia.
-- Yield and cost gaps between ring-fenced fabs and partner-linked fabs.
+- 排除外國合作夥伴的補貼附加條件。
+- 退出跨境研發聯盟的案例。
+- 受圍籬保護的晶圓廠與具備夥伴連結的晶圓廠之間的良率及成本差距。
 
-## Key terms
+## 關鍵術語
 
-- **Yield:** the share of chips on a wafer that work.
-- **Yield learning:** gradual improvement in yield through accumulated experience.
+- **良率（Yield）：** 單片晶圓上可正常運作的晶片比例。
+- **良率學習（Yield learning）：** 透過累積實務經驗逐步提升良率的過程。
 
-## Scenario link
+## 情境連結
 
-Axis 1 (great-power posture). Test it together with H2, because bridging only works if partners are allowed to cooperate.
+軸線一（強權態勢）。本假說需與 H2 一併檢驗，因為唯有在合作夥伴獲准協作的前提下，橋接機制才能發揮作用。

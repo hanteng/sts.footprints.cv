@@ -1,44 +1,44 @@
 ---
-title: "Hypothesis 3: The Green Gate"
-description: "Environmental limits and local consent increasingly determine where fabs and AI data centers can expand."
+title: "假說 3：綠色門檻（The Green Gate）"
+description: "環境限制與在地社群同意，正日益決定晶圓廠與 AI 資料中心能在何處擴張。"
 date-modified: "2026-12-24"
 title-block-banner: true
-lang: en
+
 ---
 
-## In plain terms
+## 白話說明
 
-A chip fab needs large amounts of water, reliable electricity, and local approval. This hypothesis says those physical and social limits now set where production can grow, sometimes more than money does.
+一座晶圓廠需要龐大的水資源、穩定的電力與在地社會的認可。本假說主張：這些實體環境與社會層面的限制，如今已成為決定產能可在何處擴張的關鍵門檻，其影響力有時甚至超越資金本身。
 
-## The claim
+## 核心主張
 
-Environmental limits (water, grid power, cooling, emissions) and local civic consent increasingly determine where fabs and AI data centers can expand.
+環境限制（水資源、電網供電、冷卻能力、碳排放）與在地公民同意，正日益決定晶圓廠與 AI 資料中心能夠在何處進行擴張。
 
-## Why it might hold
+## 成立理由
 
-1. **Physical limits are fixed.** Water supply, grid capacity, and cooling capacity do not grow simply because capital is available.
-2. **Approval is now a gate.** Permits, grid-connection queues, and community consultation can delay projects for years.
-3. **Supplier rules pass the gate down the chain.** Eco-design and reporting requirements can become conditions for doing business with large buyers.
+1. **實體限制具有剛性。** 供水量、電網容量與冷卻能力，並不會因為資金充裕就自動增加。
+2. **核准程序已成關鍵門檻。** 環評與建廠許可、併網排隊時程以及社區諮商程序，都可能讓專案延宕數年。
+3. **供應商規範將門檻向下游傳導。** 生態設計（eco-design）與資訊揭露要求，正逐漸成為與大型買家往來的必要前提。
 
-## Competing view
+## 競爭觀點
 
-The gate may be slower bureaucracy rather than a binding limit. Capital can sometimes buy around it, for example by funding dedicated power supply or water recycling. The question is whether money can always solve these constraints, or only some of them.
+這道門檻或許只是行政官僚程序較慢所致，而非無法跨越的硬性限制。資本有時能繞過這些障礙，例如直接出資興建專屬電廠或水資源回收系統。問題的關鍵在於：資金是否總能解決所有限制，抑或只能解決其中一部分。
 
-## Falsified if
+## 證偽條件
 
-Expansion timelines are set mainly by capital and policy decisions rather than by permits, grid queues, or water availability.
+若擴張時程主要仍由資本投入與政策決策主導，而非受制於許可證核發、併網排隊時程或水資源供給，則本假說即被證偽。
 
-## What to watch
+## 觀察指標
 
-- Permit denials and the conditions attached to approvals.
-- Grid-interconnection queue lengths.
-- Eco-design rules appearing as supplier prerequisites.
+- 許可證遭駁回的案例，以及核准時所附加的條件。
+- 電網併網排隊的等待時程長度。
+- 生態設計規範成為供應商准入先決條件的趨勢。
 
-## Key terms
+## 關鍵術語
 
-- **Grid interconnection:** the connection that lets a facility draw power from the wider electricity network.
-- **Embodied carbon:** the greenhouse gas emitted in making a product, counting its materials and production.
+- **電網併網（Grid interconnection）：** 讓設施能夠從外部大型電力網絡取電的實體連接機制。
+- **隱含碳（Embodied carbon）：** 製造一項產品過程中（涵蓋原料開採與生產製造）所排放的溫室氣體總量。
 
-## Scenario link
+## 情境連結
 
-Constraint. Apply it as a stress test to all four scenarios rather than as a driver of any one of them.
+限制條件（Constraint）。本假說應作為壓力測試套用至所有四種情境中，而非將其視為單一情境的驅動因子。

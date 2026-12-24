@@ -3,7 +3,9 @@ project:
   resources:
     - CNAME               # Added to ensure your domain file is kept during rendering
   output-dir: _site
-
+  render:
+    - "**/*.qmd"
+    
 title-zh-TW: "sts.footprints.cv"
 description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
 #description-zh-TW: |
@@ -53,13 +55,13 @@ page-footer-zh-TW:
 
 # bibliography: references.bib
 babelquarto:
-  mainlanguage: 'en'
-  languages: ['zh-TW']
+  mainlanguage: 'zh-TW'
+  languages: ['en']
   languagecodes:
-    - name: en
-      text: English
     - name: zh-TW
       text: 繁體中文
+    - name: en
+      text: English
   render_missing: false  # <--- CRITICAL: Prevents babelquarto from queuing main Chinese files in English pass
   # languagelinks: navbar
 

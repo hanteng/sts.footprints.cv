@@ -2,7 +2,7 @@
 title: "Welcome To My Blog"
 author: "Tristan O'Malley"
 date: "2026-12-19"
-categories: [reviews]
+categories: [posts]
 ---
 
 This is the first post in a Quarto blog. Welcome!

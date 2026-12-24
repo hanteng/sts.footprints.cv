@@ -1,6 +1,6 @@
 ---
-title: "About"
-subtitle: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints for Foresignts"
+title: "關於本站"
+subtitle: "社會技術系統：思考 地緣政治 與 地緣經濟 軌跡洞察"
 title-block-banner: true
 image: assets/images/profile.svg
 about:
@@ -17,32 +17,32 @@ about:
       href: https://linkedin.com
 ---
 
-Through **socio-technical systems thinking**, especially on AI, this site explores `geopolitical` and `geo-economic` dynamic **footprints** to:
+運用**社會技術系統思維**（Socio-technical Systems Thinking）看 AI，探索`地緣政治`與`地緣經濟`的變遷 **發展軌跡**，並致力達成：
 
-## **Anticipate emerging trends and contingencies 🔭:**
+## **預判新興趨勢與因應各種可能情勢🔭：**
 
-* 📡 **Signals:** What is changing, and what emerging developments deserve attention?
-* 🔄 **Dynamics:** Why are these changes occurring, and how do different systems interact?
-* 🚦 **Scenarios:** What might happen next, and how could institutions respond?
+* 🔭 **訊號（Signals）：** 哪些事物正在改變？有哪些新興發展值得關注？
+* 🔄 **動態（Dynamics）：** 這些變化為何發生？不同系統之間如何相互作用？
+* 🚦 **情境（Scenarios）：** 未來可能出現哪些發展？相關機構又該如何因應？
 
-## **Build and critically assess knowledge foundations 🧱:**
+## **建立並批判性地檢視知識基礎🧱：**
 
-* 📚 **Concepts:** What theories, frameworks, and ideas help explain socio-technical systems?
-* 🕵 **Reviews:** What insights can we draw from relevant research, articles, and books?
+* 📚 **概念（Concepts）：** 哪些理論、分析架構與觀念，有助於理解社會技術系統？
+* 🕵 **評述（Reviews）：** 我們能從相關研究、文章與書籍中獲得哪些洞見？
 
-Together, these five categories support two complementary approaches:
+上述五個分類共同構成兩條相輔相成的分析路徑：
 
-- 🔭 **Forward-looking analysis:** Signals → Dynamics → Scenarios
-- 🧱 **Knowledge foundations:** Concepts → Reviews
+- 🔭 **前瞻性分析：** 訊號（Signals）→ 動態（Dynamics）→ 情境（Scenarios）
+- 🧱 **知識基礎：** 概念（Concepts）→ 評述（Reviews）
 
-## From Socio-Technical Understanding to Strategic Intelligence
+## 從社會技術系統理解到戰略情報分析
 
-In particular, this site focuses on industrial transformations involving **artificial intelligence (AI) and semiconductors**, alongside their diffusion into everyday life. 
+本站特別關注**人工智慧（AI）與半導體產業的轉型**，以及相關技術如何逐漸擴散並融入日常生活。
 
-It examines how geopolitical and market signals are **processed, amplified, muted, or mutated** through public discourse, intelligence activities, and institutional decision-making.
+我們探討地緣政治與市場訊號如何透過公共論述、情報活動及制度決策過程，被**處理、放大、弱化或轉化**，進而影響不同參與者對局勢的理解與判斷。
 
-A central concern is how different actors seek evidence, interpret developments, and establish grounds for strategic alignment. 
+其中一項核心關懷，是不同參與者如何尋求證據、詮釋情勢發展，並建立策略協調與戰略定位的依據。
 
-By tracing how signals are produced, interpreted, transformed, and translated into strategic action, this site helps readers critically evaluate the interactions among technologies, institutions, markets, and societies within interconnected **socio-technical systems**.
+透過追蹤各類訊號如何被產生、解讀、轉化，並進一步轉譯為具體的策略行動，本站希望協助讀者批判性地檢視**技術、制度、市場與社會之間的交互作用**，深化對相互連結之**社會技術系統**的理解。
 
-Beyond understanding and analysis, advanced readers can synthesize these insights to design and develop **agentic AI applications and products** for enterprise decision-making, strategic intelligence, and geo-economic foresight.
+除了知識理解與趨勢分析之外，具備進階技術與分析能力的讀者，也能進一步整合這些洞見，設計與開發**代理式人工智慧（Agentic AI）應用與產品**，運用於企業決策、戰略情報分析及地緣經濟前瞻研究。

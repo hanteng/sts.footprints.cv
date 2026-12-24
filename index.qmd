@@ -1,9 +1,9 @@
 ---
-title: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints for Foresignts"
+title: "社會技術系統：思考 地緣政治 與 地緣經濟 軌跡洞察"
 listing:
   contents: posts
   feed:
-    categories: [concepts, reviews, signals, dynamics, scenarios]
+    categories: [概念, 評述, 訊號, 動態, 情境, posts]
   sort: "date desc"
   type: default
   categories: true
@@ -12,4 +12,3 @@ listing:
 page-layout: full
 title-block-banner: true
 ---
-

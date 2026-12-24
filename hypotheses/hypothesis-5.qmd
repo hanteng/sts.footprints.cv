@@ -1,44 +1,44 @@
 ---
-title: "Hypothesis 5: Norm Translation"
-description: "Clashes between sovereignty norms and GVC interoperability norms are settled by which norms middle powers turn into auditable standards."
+title: "假說 5：規範轉譯（Norm Translation）"
+description: "主權規範與全球價值鏈互通性規範之間的衝突，取決於中等強國將哪些規範轉化為可稽核的技術標準。"
 date-modified: "2026-12-24"
 title-block-banner: true
-lang: en
+
 ---
 
-## In plain terms
+## 白話說明
 
-Governments announce rules, but those rules only shape supply chains once they are written into technical standards that auditors can check. This hypothesis says middle powers often decide which principles survive that translation.
+政府會頒布各種規則，但這些規則唯有被轉寫成稽核人員得以檢驗的技術標準後，才能真正形塑供應鏈的運作。本假說主張：在這段「轉譯」過程中，往往是由中等強國決定哪些原則能夠留存下來。
 
-## The claim
+## 核心主張
 
-The outcome of clashes between sovereignty norms and GVC interoperability norms depends on which norms middle powers convert into auditable technical standards.
+主權規範（sovereignty norms）與全球價值鏈互通性規範（GVC interoperability norms）之間衝突的最終結果，取決於中等強國將哪些規範轉化為可稽核的技術標準。
 
-## Why it might hold
+## 成立理由
 
-1. **Standards are the working layer.** Firms comply with certification schemes and technical specifications, not with broad declarations.
-2. **Middle powers host the venues.** Standards bodies, testing labs, and certification agencies in middle-power hubs give those countries a say in what gets written.
-3. **Translation adds choices.** Each step from principle to standard involves decisions about scope, measurement, and enforcement.
+1. **標準才是實際運作層。** 企業遵循的是驗證制度與技術規格，而非抽象的政治宣言。
+2. **中等強國掌握關鍵場域。** 設於中等強國樞紐的標準制定機構、測試實驗室與驗證單位，賦予這些國家對標準條文內容的話語權。
+3. **轉譯過程引入了選擇空間。** 從抽象原則落實為具體標準的每一步，都涉及適用範圍、衡量方式與執行力度的裁量。
 
-## Competing view
+## 競爭觀點
 
-Great powers may write the standards directly and leave middle powers as passive adopters. In that case, the translation step adds little. This hypothesis depends on that step being real and consequential.
+強權或許會直接主導標準制定，讓中等強國淪為被動接受者。在這種情況下，「轉譯」環節幾乎不具實質意義。本假說成立的前提，在於這個轉譯步驟確實存在且具備決定性影響。
 
-## Falsified if
+## 證偽條件
 
-Standards outcomes track great-power norms directly, with no observable middle-power translation step between them.
+若最終的標準結果直接反映強權的規範主張，且兩者之間觀察不到任何中等強國的轉譯介入痕跡，則本假說即被證偽。
 
-## What to watch
+## 觀察指標
 
-- Standards-body submissions from middle-power hubs.
-- Certification regimes and their adoption by suppliers.
-- Harmonization or divergence in regulatory text across jurisdictions.
+- 來自中等強國樞紐向標準制定機構提交的草案與提案。
+- 各類驗證制度及其在供應商之間的採用率。
+- 不同司法管轄區之間法規條文的協調趨同或分歧程度。
 
-## Key terms
+## 關鍵術語
 
-- **Interoperability:** the ability of systems or products from different sources to work together.
-- **Certification:** a formal check that a product or process meets a specified standard.
+- **互通性（Interoperability）：** 來自不同來源的系統或產品能夠彼此協同運作的能力。
+- **驗證（Certification）：** 正式檢驗一項產品或流程是否符合特定標準的程序。
 
-## Scenario link
+## 情境連結
 
-Mechanism linking both axes. If later you want eight scenarios instead of four, this is the candidate third axis.
+連結兩大軸線的運作機制。若後續希望將情境分析從四種擴展為八種，本假說便是候選的第三條軸線。

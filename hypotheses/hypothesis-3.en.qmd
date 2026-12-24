@@ -1,0 +1,44 @@
+---
+title: "Hypothesis 3: The Green Gate"
+description: "Environmental limits and local consent increasingly determine where fabs and AI data centers can expand."
+date-modified: "2026-12-24"
+title-block-banner: true
+lang: en
+---
+
+## In plain terms
+
+A chip fab needs large amounts of water, reliable electricity, and local approval. This hypothesis says those physical and social limits now set where production can grow, sometimes more than money does.
+
+## The claim
+
+Environmental limits (water, grid power, cooling, emissions) and local civic consent increasingly determine where fabs and AI data centers can expand.
+
+## Why it might hold
+
+1. **Physical limits are fixed.** Water supply, grid capacity, and cooling capacity do not grow simply because capital is available.
+2. **Approval is now a gate.** Permits, grid-connection queues, and community consultation can delay projects for years.
+3. **Supplier rules pass the gate down the chain.** Eco-design and reporting requirements can become conditions for doing business with large buyers.
+
+## Competing view
+
+The gate may be slower bureaucracy rather than a binding limit. Capital can sometimes buy around it, for example by funding dedicated power supply or water recycling. The question is whether money can always solve these constraints, or only some of them.
+
+## Falsified if
+
+Expansion timelines are set mainly by capital and policy decisions rather than by permits, grid queues, or water availability.
+
+## What to watch
+
+- Permit denials and the conditions attached to approvals.
+- Grid-interconnection queue lengths.
+- Eco-design rules appearing as supplier prerequisites.
+
+## Key terms
+
+- **Grid interconnection:** the connection that lets a facility draw power from the wider electricity network.
+- **Embodied carbon:** the greenhouse gas emitted in making a product, counting its materials and production.
+
+## Scenario link
+
+Constraint. Apply it as a stress test to all four scenarios rather than as a driver of any one of them.

@@ -1,0 +1,52 @@
+---
+title: "Hypotheses"
+description: "Working Hypotheses: Global Value Chain Footprints of AI and Semiconductors"
+lang: en
+listing:
+  contents:
+    - "hypothesis-*.qmd"
+  sort: "title asc"
+  type: default
+  fields: [title, description, date-modified]
+  field-display-names:
+    title: "Hypothesis"
+    description: "Research Focus"
+    date-modified: "Last Updated"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+## Global Value Chain Footprints of AI and Semiconductors
+
+### What this section is for
+
+These five working hypotheses test how AI and semiconductor supply chains are changing. Each makes one claim that could turn out to be false, and each names the evidence that would show it. Together they feed two scenario axes: how great powers behave, and what role middle powers play.
+
+### Key terms
+
+- **Global value chain (GVC):** the network of firms and countries that together design, make, and sell a product.
+- **Middle power:** a country with an important part of the chain but not the scale of a great power. Examples include Taiwan, South Korea, Japan, the Netherlands, Malaysia, and Singapore.
+- **Ring-fencing:** building or keeping a capability inside one bloc so rivals cannot cut it off.
+- **Bargaining power:** how much a party gains from a deal, which depends on its options if the deal fails.
+- **Quintuple Helix:** a model of innovation that adds civil society and the natural environment to government, industry, and academia.
+
+### How the hypotheses fit together
+
+| Hypothesis | Question it asks | Role in the scenarios |
+|---|---|---|
+| H1: The Ring-Fence Trap | Does re-shoring weaken the ties that make chips work? | Driver of great-power posture (Axis 1) |
+| H2: Middle-Power Bridging | Do middle powers gain by linking rival blocs? | Driver of middle-power role (Axis 2) |
+| H3: The Green Gate | Do environmental limits decide where fabs can grow? | Constraint tested against every scenario |
+| H4: The Duplication Penalty | Does duplicated capacity cost more per unit of compute? | Outcome measure |
+| H5: Norm Translation | Do middle powers decide which rules become standards? | Link between the two axes |
+
+Each row is a claim to test, not a conclusion.
+
+### Critical notes on the source material
+
+- The old value chain is often described as a Prisoner's Dilemma. That label misleads, because cooperation there could be sustained by repeated interaction and shared gains. These pages instead ask when that cooperation breaks down.
+- Naming individual leaders would make the hypotheses expire with one term in office. These pages refer to state posture instead.
+- Node-level (or Hub-level as in "Hub-and-Spoke" ) specifics, such as particular alliances, corridors, and national strategies, remain unsourced and stay out of these pages until cited.
