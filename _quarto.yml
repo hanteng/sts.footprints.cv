@@ -1,11 +1,28 @@
 project:
   type: website
+  resources:
+    - CNAME               # Added to ensure your domain file is kept during rendering
+  output-dir: _site
+
+title-zh-TW: "sts.footprints.cv"
+description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
+#description-zh-TW: |
+#    (TBD)
+cover-image-alt-zh-TW: "(TBD)"  
 
 website:
   title: "sts.footprints.cv"
+  #subtitle: "<small>TBD</small>" # works only in book
   favicon: favicon-96x96.png
   description: "Socio-technical Systems: Thinking Geo-Political and Geo-Economic Footprints"
+  #author: # works only in book
+  #  - name: "Han-Teng Liao (廖漢騰)"
+  #    orcid: "0000-0003-1081-5599"   # replace with actual ORCID
+  #    affiliations: "Independent Author"
   site-url: https://sts.footprints.cv # you must change this appropriately for RSS feeds to work properly
+  sidebar:
+    style: docked
+    collapse-level: 1
   navbar:
     logo: favicon.svg
     logo-alt: "Site Logo"
@@ -19,8 +36,44 @@ website:
         href: https://sts.footprints.cv
       - icon: rss
         href: index.xml
+
+
+page-footer:
+  left: |
+    sts.footprints.cv
+    © Han-Teng Liao
+  right: |
+    This book website is built by using <a href="https://quarto.org/">Quarto</a>.
+page-footer-zh-TW:
+  left: |
+     sts.footprints.cv
+     © Han-Teng Liao
+  right: |
+    本站使用 <a href="https://quarto.org/">Quarto</a> 製作。
+
+# bibliography: references.bib
+babelquarto:
+  mainlanguage: 'en'
+  languages: ['zh-TW']
+  languagecodes:
+    - name: en
+      text: English
+    - name: zh-TW
+      text: 繁體中文
+  render_missing: false  # <--- CRITICAL: Prevents babelquarto from queuing main Chinese files in English pass
+  # languagelinks: navbar
+
+
+
+format-zh-TW:
+  html:
+    lang: zh-TW
+
+# Main book metadata in English
+
 format:
   html:
+    lang: en
     respect-user-color-scheme: true
     theme:
       dark: [spacelab, theme/spacelab-dark.scss, custom.scss]
@@ -35,18 +88,6 @@ format:
         <meta name="apple-mobile-web-app-title" content="sts frame" />
         <link rel="manifest" href="/site.webmanifest?v=20261223" />
 
-babelquarto:
-  mainlanguage: 'en'
-  languages: ['zh-TW']
-  languagecodes:
-    - name: en
-      text: English
-    - name: zh-TW
-      text: 繁體中文
-  render_missing: false  # <--- CRITICAL: Prevents babelquarto from queuing main Chinese files in English pass
-  title-zh-TW: "sts.footprints.cv"
-  description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
-  # languagelinks: navbar
 
 language:
   zh-TW:

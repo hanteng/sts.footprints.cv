@@ -45,10 +45,82 @@ jobs:
              github::ropensci-review-tools/babelquarto@main
         #    github::hanteng/babelquarto@main
 
-      - name: Render multilingual website
+      # 5. Critical babelquarto
+      #- name: Render multilingual website
+      #  run: |
+      #    babelquarto::render_website()
+      #  shell: Rscript {0}
+      - name: Render Multilingual Book/website
+        id: render
+        continue-on-error: true
+        env:
+          QUARTO_LOG_LEVEL: INFO
         run: |
-          babelquarto::render_website()
-        shell: Rscript {0}
+          Rscript -e '
+            cat("=== Working Directory ===\n")
+            print(getwd())
+
+            unlink("_site", recursive = TRUE)
+
+            cat("=== babelquarto SHA in use at render time ===\n")
+            print(utils::packageDescription("babelquarto")$RemoteSha)
+
+            verify_includes <- function() {
+              cat(sprintf("\n--- Verifying includes in: %s ---\n", getwd()))
+              qmd_files <- fs::dir_ls(recurse = TRUE, regexp = "\\.(qmd|Rmd)$")
+              bad <- character(0)
+              for (f in qmd_files) {
+                lines <- tryCatch(readLines(f, warn = FALSE), error = function(e) character(0))
+                inc_lines <- grep("\\{\\{<\\s*include\\s+", lines, value = TRUE, perl = TRUE)
+                for (l in inc_lines) {
+                  m <- regmatches(l, regexpr("(?<=include\\s)[^ >]+", l, perl = TRUE))
+                  if (length(m) == 1) {
+                    target <- file.path(dirname(f), m)
+                    if (!fs::file_exists(target)) {
+                      bad <- c(bad, sprintf("%s -> MISSING include target %s (resolved: %s)", f, m, target))
+                    }
+                  }
+                }
+              }
+              if (length(bad) > 0) {
+                cat("!! BROKEN INCLUDES FOUND:\n")
+                cat(paste(" -", bad), sep = "\n")
+              } else {
+                cat(sprintf("OK: all includes across %d files resolved.\n", length(qmd_files)))
+              }
+            }
+
+            trace(
+              quarto::quarto_render,
+              tracer = quote(verify_includes())
+            )
+
+            trace(
+              babelquarto::render_website,
+              tracer = quote(cat("\n=== babelquarto::render_website triggered ===\n"))
+            )
+            cat("=== Repo Root ===\n", getwd(), "\n")
+            cat("=== R Temp Dir ===\n", tempdir(), "\n")
+            cat("=== Normalized Temp Dir ===\n", normalizePath(tempdir()), "\n")
+
+            result <- tryCatch({
+              babelquarto::render_website()
+              "success"
+            }, error = function(e) {
+              cat("\n=== CAUGHT ERROR ===\n")
+              print(e)
+              cat("\n=== CALL STACK AT ERROR ===\n")
+              calls <- sys.calls()
+              if (!is.null(calls)) {
+                for (i in seq_along(calls)) {
+                  cat(sprintf("[%d] ", i)); print(calls[[i]])
+                }
+              }
+              "failed"
+            })
+            cat("\n=== render_website() result:", result, "===\n")
+            if (identical(result, "failed")) quit(status = 1, save = "no")
+          '
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
