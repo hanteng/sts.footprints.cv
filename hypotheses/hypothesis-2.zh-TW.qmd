@@ -1,0 +1,6 @@
+---
+title: "Hypothesis 2: Supply Chain Dependencies"
+description: "Examining dependencies across semiconductor production networks."
+date-modified: "2026-12-24"
+title-block-banner: true
+---

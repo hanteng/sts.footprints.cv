@@ -1,0 +1,6 @@
+---
+title: "Hypothesis 1: Geographic Concentration"
+description: "Examining the geographic concentration of semiconductor value chains."
+date-modified: "2026-12-24"
+title-block-banner: true
+---

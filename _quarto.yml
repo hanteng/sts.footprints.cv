@@ -11,6 +11,7 @@ website:
     logo-alt: "Site Logo"
     logo-href: index.html # Defaults to the root pag
     right:
+      - hypotheses/index.qmd
       - page-about.qmd
       - icon: github
         href: https://github.com/hanteng/sts.footprints.cv
