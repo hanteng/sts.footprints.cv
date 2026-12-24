@@ -1,6 +1,7 @@
 ---
-title: "假說"
-description: "工作假說：人工智慧與半導體的全球價值鏈足跡"
+title: "研究假說"
+description: "工作假說：AI 與半導體的全球價值鏈足跡"
+lang: zh-TW
 listing:
   contents:
     - "hypothesis-*.qmd"
@@ -8,9 +9,9 @@ listing:
   type: default
   fields: [title, description, date-modified]
   field-display-names:
-    title: "Hypothesis"
-    description: "Research Focus"
-    date-modified: "Last Updated"
+    title: "假說"
+    description: "研究焦點"
+    date-modified: "最後更新"
   categories: false
   sort-ui: false
   filter-ui: false
@@ -18,4 +19,35 @@ page-layout: full
 title-block-banner: true
 ---
 
-## 人工智慧與半導體的全球價值鏈足跡
+## AI 與半導體的全球價值鏈足跡
+
+### 本節目的
+
+這五項工作假說旨在檢驗 AI 與半導體供應鏈如何演變。每項假說皆提出一個「可被證偽」的核心主張，並明確列出足以推翻該主張的證據。這些假說共同支撐兩大情境軸線：強權如何採取行動，以及中等強國扮演何種角色。
+
+### 關鍵術語
+
+- **全球價值鏈（GVC）：** 共同設計、製造並銷售一項產品的企業與國家網絡。
+- **中等強國（Middle power）：** 在價值鏈中掌握關鍵環節，但不具備強權規模的國家。例如台灣、南韓、日本、荷蘭、馬來西亞與新加坡。
+- **圍籬化（Ring-fencing）：** 在單一陣營內部建立或保留特定產能與技術能力，以防對手切斷供應。
+- **議價能力（Bargaining power）：** 一方在談判中所能獲取的利益多寡，取決於談判破局時該方所擁有的替代選項。
+- **五重螺旋（Quintuple Helix）：** 一種創新模型，在政府、產業與學界之外，進一步納入公民社會與自然環境。
+
+### 各項假說如何相互銜接
+
+| 假說 | 核心提問 | 在情境分析中的角色 |
+|---|---|---|
+| H1：圍籬陷阱（The Ring-Fence Trap） | 製造回流（Re-shoring）是否會削弱讓晶片產業得以運作的連結？ | 強權態勢的驅動因子（軸線一） |
+| H2：中等強國的橋接角色（Middle-Power Bridging） | 中等強國是否能透過連結競爭陣營而獲益？ | 中等強國角色的驅動因子（軸線二） |
+| H3：綠色門檻（The Green Gate） | 環境限制是否決定了晶圓廠能在何處擴張？ | 針對所有情境進行檢驗的限制條件 |
+| H4：重複建設代價（The Duplication Penalty） | 重複建置產能是否會推高每單位算力的成本？ | 結果衡量指標 |
+| H5：規範轉譯（Norm Translation） | 中等強國是否決定了哪些規則能成為共通標準？ | 連結兩大軸線的橋樑 |
+
+表格中的每一列皆為待檢驗的主張，而非既定結論。
+
+### 關於資料來源的重要說明
+
+- 過去的價值鏈常被形容為「囚徒困境」，但這種標籤容易產生誤導，因為當時的合作是由重複互動與共享利益所維繫的。本系列頁面轉而探討這套合作機制會在何時瓦解。
+- 若直接點名特定政治領袖，將使假說隨著單一任期結束而過時；因此，本系列頁面一律以「國家態勢（state posture）」代稱。
+- 涉及特定結點或樞紐（如軸輻式網路）的細節（例如具體聯盟、產業走廊與各國戰略），在取得明確引用來源前，暫不納入本系列頁面中。
+:::
