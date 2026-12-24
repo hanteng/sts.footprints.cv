@@ -42,8 +42,8 @@ jobs:
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
           packages: |
-             github::ropensci-review-tools/babelquarto@main
-        #    github::hanteng/babelquarto@main
+            github::hanteng/babelquarto@main
+        #   github::ropensci-review-tools/babelquarto@main
 
       # 5. Critical babelquarto
       #- name: Render multilingual website
