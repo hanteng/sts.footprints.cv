@@ -1,0 +1,66 @@
+---
+title: "Hypothesis 6: The Diffusion Lag"
+description: "Does falling price per unit of capability shorten the lag before frontier capability reaches non-frontier actors?"
+date-modified: "2026-12-24"
+title-block-banner: true
+lang: en
+---
+
+## In plain terms
+
+A frontier AI model's capabilities gradually become available to other actors after the model first appears. The time between those two points is the diffusion lag. If inference costs keep falling, the same capability becomes cheaper, and in principle more actors can access it sooner. This hypothesis tests whether falling prices actually shorten that lag.
+
+## The claim
+
+A fall in the price per unit of capability shortens the diffusion lag, the time before frontier capability reaches non-frontier actors.
+
+## Why it might hold
+
+1. **Open weights and distillation let existing capability be reproduced at lower cost.** Once frontier capability is public, later actors can copy similar performance for less.
+2. **Hardware generations reduce the compute needed per unit of work.** The same inference task requires fewer resources on newer hardware.
+3. **Competition between clouds and independent hosts pushes prices down.** Lower prices put the required capability within reach of more actors.
+
+## The link to the threat point
+
+The diffusion lag is the threat point of non-frontier actors. A shorter lag gives them more alternatives to fall back on in a negotiation, and so more bargaining leverage. This connects directly to the bridging claim in H2. A longer lag strengthens the bargaining position of frontier actors.
+
+## Competing view
+
+- **Public utility theory.** Frontier compute and model capability have scale economies and high entry barriers, so access may be allocated by regulation or contract. In that case prices can fall while the lag stays long. A falling price does not by itself mean diffusion.
+- **The frontier moves.** Each step forward raises the starting point that non-frontier actors observe. If the frontier moves faster than prices fall, the lag may not shorten.
+- **Price is not access.** A low price does not guarantee availability. Export conditions and cloud contract quotas can still limit use.
+
+## Falsified if
+
+Across comparable capability tiers, periods with larger percentage falls in price per unit of capability show no shorter diffusion lag than periods with smaller falls, within the review window.
+
+This condition also separates the two worlds. If diffusion is driven by competition, falling prices should be followed by shorter lags. If access is allocated by rationing, prices can fall while the lag stays the same.
+
+## Measurement
+
+- **Diffusion lag:** the number of months between the first date a frontier model reaches a given score on a benchmark and the first date a non-frontier actor reaches the same score on that benchmark.
+- **Price per unit of capability:** the inference price per million tokens at that benchmark score, adjusted for inflation and exchange rates.
+- **Frontier threshold and non-frontier actor definitions** must be fixed before data collection and held constant across the review window.
+- **Multiple benchmarks** are used to reduce the effect of any single benchmark being gamed or contaminated.
+
+## What to watch
+
+- Inference price changes for models at the same benchmark score.
+- Dates on which frontier models and non-frontier actors first reach the same benchmark scores.
+- How quickly open-weight models match earlier frontier scores after release.
+- Use restricted by export conditions, contract quotas, or cloud access terms.
+
+## Key terms
+
+- **Diffusion lag:** the time it takes a capability available at the frontier to reach non-frontier actors at the same price.
+- **Price per unit of capability:** the price at a fixed level of model performance.
+- **Threat point:** the payoff an actor receives if negotiations break down. It sets bargaining leverage.
+- **Frontier model:** the largest and most capable AI model at a given time.
+- **Inference:** running a trained model to produce outputs.
+- **Public utility theory:** the view that essential services with scale economies and high entry barriers tend toward concentrated supply, with access set by regulation.
+
+Full definitions are in the glossary on the Hypotheses index page.
+
+## Scenario link
+
+Not a separate axis. A cross-check on H1 and H2. If the lag shortens as prices fall, the ring-fence trap is weaker at the model layer, because restricting chips cannot recall weights that have already been released. If the lag persists, scenarios with concentrated frontier access are more stable. Test it against H1 before treating either result as settled.
