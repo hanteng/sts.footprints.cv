@@ -1,6 +1,6 @@
 ---
 title: "Hypothesis 2: Middle-Power Bridging"
-description: "Middle-power hubs gain leverage by linking complementary nodes across rival blocs rather than aligning with one."
+description: "Middle powers gain leverage by hosting nodes that serve rival blocs at the chip, compute, and model layers."
 date-modified: "2026-12-24"
 title-block-banner: true
 lang: en
@@ -8,37 +8,57 @@ lang: en
 
 ## In plain terms
 
-A bridge connects two networks that would otherwise have little contact. This hypothesis says that a middle-power hub that is useful to both sides of a rivalry can negotiate better terms than a hub tied to only one side.
+A bridge links two networks that would otherwise have little contact. A middle-power hub that is useful to both sides of a rivalry may negotiate better terms than one tied to a single side. This hypothesis tests whether that advantage actually exists.
 
 ## The claim
 
-Middle-power hubs gain leverage by linking complementary nodes (equipment, packaging, materials, back-end assembly) across rival blocs rather than aligning with one.
+Middle powers gain bargaining leverage, and better bargaining outcomes, by hosting complementary nodes that serve rival blocs at the chip, compute, and frontier-model layers.
+
+## What bridging requires
+
+Bridging is not a unilateral act. It requires partners to participate voluntarily. Each participant must satisfy a participation constraint: joining the bridging arrangement must pay at least as much as staying in a single bloc or exiting. If either great power judges the cost of bridging to exceed its benefit, it can bar or limit partner participation, and the bridge fails. Whether bridging persists therefore depends on great-power posture (H1) and on each party's participation constraint, not only on the middle power's choice.
 
 ## Why it might hold
 
 1. **Irreplaceable nodes create options.** A hub that supplies something neither bloc can fully replace has a stronger bargaining position.
-2. **Options set the terms.** In bargaining, a party's leverage depends on what it can do if a deal fails. A bridge keeps more alternatives open than a single-bloc partner.
-3. **Domestic constraints shape deals.** Hubs negotiate with their own industries, legislatures, and publics as well as with foreign partners. Bridging can ease those domestic limits by keeping several markets open.
+2. **Options set the terms.** A party's leverage depends on what it can do if a deal fails. A bridge keeps more alternatives open than a single-bloc partner does.
+3. **Domestic constraints shape deals.** Hubs negotiate with their own industries, legislatures, and publics as well as with foreign partners. Keeping several markets open can ease those domestic limits.
 
 ## Competing view
 
-Bridging may be possible only because a great power allows it. Whether it persists depends on the great power's tolerance, which is why this hypothesis is linked to Axis 1. Bridges also cost something: running parallel relationships is expensive, and a hub that tries to serve both sides may lose the trust of each.
+- **Bridging may be a great-power allowance.** It may exist only because a great power permits it. Whether it persists depends on that tolerance, which is why this hypothesis is linked to Axis 1.
+- **Bridges are costly.** Running parallel relationships is expensive, and serving both sides can lower the trust each side places in the hub.
+- **Great powers may prefer bilateral deals.** If they negotiate with middle powers one by one rather than through a bridge, the bridge yields no bargaining advantage.
 
 ## Falsified if
 
-Across comparable episodes, bridging hubs win no better terms in licensing, subsidy, or access deals than hubs aligned with one bloc.
+Across comparable deals at each layer, bridging hubs win no better terms in licensing, hosting, or access than hubs tied to one bloc.
+
+Comparisons must control for whether a great power permitted the bridge. Comparing only cases where bridging was allowed would introduce selection bias.
+
+## Measurement
+
+- **Bargaining outcomes:** the specific terms of licensing, hosting, and access, recorded for comparable deals.
+- **Threat point:** each party's alternatives if a deal fails, proxied by the number of substitute partners, capacity, or markets available.
+- **Controls:** the great power's tolerance for bridging, coded by whether it restricts partner participation, and deal size.
 
 ## What to watch
 
-- Pilot lines and R&D partnerships that exclude both superpowers.
+- Pilot lines, data-center partnerships, and model-evaluation agreements that exclude both superpowers.
 - Terms won in licensing and subsidy negotiations.
-- Signs that clustered industrial hubs are dispersing, which would weaken the bridge.
+- Restrictions on partner participation, such as export conditions or investment screening.
+- Clustered hubs dispersing, which would weaken the basis for bridging.
 
 ## Key terms
 
-- **Node:** one stage of the value chain, such as lithography or packaging.
+- **Threat point:** the payoff an actor receives if negotiations break down. It sets bargaining leverage. Also called the outside option.
+- **Participation constraint:** the condition that joining an arrangement yields at least as much payoff as staying out.
+- **Node:** one stage of a value chain, such as lithography or packaging.
+- **Sovereign compute:** data-center capacity a state or firm controls within its own jurisdiction.
 - **Two-level game:** a negotiation in which a leader must satisfy both foreign partners and domestic groups.
+
+Full definitions are in the glossary on the Hypotheses index page.
 
 ## Scenario link
 
-Axis 2 (middle-power role). Test it inside each scenario rather than in isolation, since its success depends on Axis 1.
+Axis 2 (middle-power role). Test it inside each scenario, since its success depends on Axis 1.
