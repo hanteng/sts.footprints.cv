@@ -1,6 +1,6 @@
 ---
-title: "Hypothesis 3: The Green Gate"
-description: "Environmental limits and local consent increasingly determine where fabs and AI data centers can expand."
+title: "Hypothesis 3: Physical Limits"
+description: "Do power, water, cooling, and critical minerals limit the timing and location of fab and data-center expansion?"
 date-modified: "2026-12-24"
 title-block-banner: true
 lang: en
@@ -8,37 +8,51 @@ lang: en
 
 ## In plain terms
 
-A chip fab needs large amounts of water, reliable electricity, and local approval. This hypothesis says those physical and social limits now set where production can grow, sometimes more than money does.
+Fabs and data centers need large amounts of power, water, and cooling capacity. These are physical inputs that cannot be obtained instantly by adding capital. This hypothesis tests whether these physical conditions actually determine when and where expansion happens, rather than following from money and policy alone. Local consent is not covered here; it is treated in H7.
 
 ## The claim
 
-Environmental limits (water, grid power, cooling, emissions) and local civic consent increasingly determine where fabs and AI data centers can expand.
+Power, water, cooling capacity, and critical minerals limit the timing and location of fab and data-center expansion. The constraint also reaches the frontier-model layer indirectly, because the compute a model can access is bounded by it.
 
 ## Why it might hold
 
-1. **Physical limits are fixed.** Water supply, grid capacity, and cooling capacity do not grow simply because capital is available.
-2. **Approval is now a gate.** Permits, grid-connection queues, and community consultation can delay projects for years.
-3. **Supplier rules pass the gate down the chain.** Eco-design and reporting requirements can become conditions for doing business with large buyers.
+1. **Physical supply has limits.** Water sources, grid capacity, and cooling capacity do not expand simply because capital is committed.
+2. **Grid connection takes time.** Interconnection queues, substation construction, and transmission works often stretch project timelines beyond the point when funding is in place.
+3. **Critical-mineral processing is concentrated.** Refining capacity for some critical materials sits in a small number of locations, creating supply bottlenecks.
 
 ## Competing view
 
-The gate may be slower bureaucracy rather than a binding limit. Capital can sometimes buy around it, for example by funding dedicated power supply or water recycling. The question is whether money can always solve these constraints, or only some of them.
+- **Capital can buy around the limits.** Dedicated power supply, on-site generation, and water recycling can make a project less dependent on existing grid or water capacity.
+- **The limit may be administrative.** What looks like a physical bottleneck is sometimes an approval or planning delay rather than a shortage.
+- **Limits can be substituted.** More efficient process nodes and hardware generations may reduce demand for specific resources, weakening the constraint.
+
+The key question is which limits money can solve and which it cannot.
 
 ## Falsified if
 
-Expansion timelines are set mainly by capital and policy decisions rather than by permits, grid queues, or water availability.
+After controlling for capital committed and policy support, the availability of power, water, cooling, and critical minerals shows no association with the timing or location of expansion.
+
+## Measurement
+
+- **Timing:** months from project announcement to capacity coming online.
+- **Location:** within a region, the degree to which projects are allocated to or deferred from sites according to physical conditions.
+- **Physical conditions:** available grid capacity, interconnection queue length, water permit volumes, and cooling requirements, recorded from public sources.
+- **Controls:** size of capital committed and strength of policy support.
 
 ## What to watch
 
-- Permit denials and the conditions attached to approvals.
-- Grid-interconnection queue lengths.
-- Eco-design rules appearing as supplier prerequisites.
+- Grid-interconnection queue lengths and waiting times.
+- Issuance and conditions of water and power permits.
+- Construction of dedicated power and water-recycling facilities.
+- Geographic concentration of critical-mineral processing capacity.
 
 ## Key terms
 
 - **Grid interconnection:** the connection that lets a facility draw power from the wider electricity network.
 - **Embodied carbon:** the greenhouse gas emitted in making a product, counting its materials and production.
 
+Full definitions are in the glossary on the Hypotheses index page.
+
 ## Scenario link
 
-Constraint. Apply it as a stress test to all four scenarios rather than as a driver of any one of them.
+Constraint. Stress-test all four scenarios with it rather than treating it as a driver of any one. Local consent is handled in H7.
