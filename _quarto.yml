@@ -5,6 +5,11 @@ project:
   output-dir: _site
   render:
     - "**/*.qmd"
+  resources:
+    - "*.png"
+    - "*.svg"
+# explicitly tells Quarto to copy PNG and SVG files from your project root.
+# https://quarto.org/docs/reference/projects/websites.html
     
 title-zh-TW: "sts.footprints.cv"
 description-zh-TW: "社-技-系：思考地緣政治及經濟足跡"
@@ -57,25 +62,23 @@ page-footer-zh-TW:
 babelquarto:
   mainlanguage: 'zh-TW'
   languages: ['en']
+  render_missing: false  # <--- CRITICAL: Prevents babelquarto from queuing main Chinese files in English pass
+  languagelinks: navbar  # typical use: Websites and blogs (as opposed to sidebar)
   languagecodes:
     - name: zh-TW
-      text: 繁體中文
+      text: 正體中文
     - name: en
       text: English
-  render_missing: false  # <--- CRITICAL: Prevents babelquarto from queuing main Chinese files in English pass
-  # languagelinks: navbar
 
-
-
-format-zh-TW:
+format-en:
   html:
-    lang: zh-TW
+    lang: en
 
 # Main book metadata in English
 
 format:
   html:
-    lang: en
+    lang: zh-TW
     respect-user-color-scheme: true
     theme:
       dark: [spacelab, theme/spacelab-dark.scss, custom.scss]
