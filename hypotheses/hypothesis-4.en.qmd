@@ -1,6 +1,6 @@
 ---
-title: "Hypothesis 4: The Duplication Penalty"
-description: "Parallel capacity built for security reasons carries a higher environmental cost per unit of compute."
+title: "Hypothesis 4: The Redundancy Footprint"
+description: "Does capacity built twice for security reasons carry a higher environmental footprint per unit of useful output than consolidated supply?"
 date-modified: "2026-12-24"
 title-block-banner: true
 lang: en
@@ -8,40 +8,62 @@ lang: en
 
 ## In plain terms
 
-If each bloc builds its own fabs and data centers, each facility may run below full capacity, and the total materials and energy used rise. This hypothesis tests whether duplication makes each chip more costly in environmental terms.
+If each bloc builds its own fabs and data centers for security reasons, each facility may run below full use, and total materials and energy inputs rise. This hypothesis tests whether duplication raises the environmental footprint of each unit of useful output. The footprint is an externality, borne by society, and does not enter the builder's payoff.
 
 ## The claim
 
-Parallel fabrication and compute capacity built for security reasons carries higher embodied carbon, water use, and energy per unit of compute than consolidated supply chains.
+Parallel capacity built for security reasons carries higher embodied carbon, water use, and energy per unit of useful output than consolidated supply.
+
+Useful output depends on the layer: qualified chips at the chip layer, deliverable compute at the compute layer, and model output at the frontier-model layer.
 
 ## Why it might hold
 
-1. **Lower utilization.** Smaller duplicated plants spread fixed costs over fewer chips, so each chip carries more embodied impact.
-2. **Redundant construction.** Building similar facilities twice repeats the materials and energy spent on construction.
-3. **Longer, less efficient logistics or less shared infrastructure** can add to the total, depending on the case.
+1. **Lower utilization.** Smaller duplicated plants spread the same fixed burden over fewer units, so each unit carries more embodied impact.
+2. **Repeated construction.** Building similar facilities twice repeats the materials and energy invested in construction.
+3. **Less shared infrastructure.** Separate power, water, and logistics arrangements can raise totals, depending on the case.
+
+## The game-theoretic link
+
+In the H1 payoff matrix, the footprint does not enter any actor's payoff. Each bloc may choose duplication for security reasons, which can be individually rational, while the aggregate footprint is an externality borne by society. Individually optimal choices and the socially optimal outcome can therefore diverge. This is why H4 must be measured directly and cannot be inferred from the H1 equilibria.
 
 ## Competing view
 
-Duplication can shorten supply routes and place production closer to end markets, which may cut transport emissions. Newer, more efficient process nodes may also offset the penalty. The net effect is an empirical question.
+- **Shorter supply routes.** Dispersed capacity may sit closer to end markets, cutting transport emissions.
+- **Process and hardware gains.** Newer process nodes and hardware generations may offset the penalty of duplication.
+- **Frontier models differ.** At the model layer, duplication mainly means repeated training runs. Distillation and open weights can spread capability, so the duplication may be smaller than assumed.
 
-## Moderator to test, not assume
+## Moderator: shared eco-design standards
 
-Shared eco-design standards may narrow the gap. Whether they do is part of what this hypothesis tests.
+Shared eco-design standards may narrow the gap between duplicated and consolidated capacity. This is a hypothesis to test, not an assumption.
 
 ## Falsified if
 
-Duplicated capacity shows no higher per-unit footprint than consolidated capacity, after controlling for process node generation and manufacturing type.
+After controlling for process node, hardware generation, and utilization, duplicated and consolidated capacity show no difference in footprint per unit of useful output.
+
+## Measurement
+
+- **Footprint measures:** embodied carbon, water, and energy per qualified wafer, per deliverable unit of compute, or per unit of model output.
+- **Comparison unit:** capacity on the same process node and hardware generation, split into duplicated and consolidated groups.
+- **Controls:** process node, hardware generation, and utilization. Utilization is also reported separately as a mediating channel.
+- **Social externalities:** local water stress, grid load, and labor effects are recorded separately and are not merged with carbon totals.
 
 ## What to watch
 
-- Embodied-carbon disclosures across rival supply chains.
-- Uptake of shared product passports (standardized digital records of a product's environmental data).
+- Embodied-carbon disclosures across each supply chain.
+- Energy and water reporting for data centers in each bloc.
+- Uptake of shared product passports, which are standardized digital records of environmental data.
+- Changes in utilization across facilities.
 
 ## Key terms
 
+- **Redundancy footprint:** the embodied carbon, water, and energy generated by building capacity more than once, measured per unit of useful output. Treated as an externality in this hypothesis.
+- **Externality:** a cost or benefit borne by people outside the game, not counted in the builder's payoff.
 - **Process node:** a generation of chip manufacturing technology, usually named by its feature size.
 - **Utilization:** the share of a facility's capacity actually in use.
+- **Product passport:** a standardized digital record of a product's environmental data.
+
+Full definitions are in the glossary on the Hypotheses index page.
 
 ## Scenario link
 
-Outcome indicator. It measures what each scenario costs rather than driving the scenario.
+Outcome indicator (externality). It measures what each scenario costs society rather than driving the scenario.
