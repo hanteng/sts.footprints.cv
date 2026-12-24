@@ -1,0 +1,44 @@
+---
+title: "Hypothesis 5: Norm Translation"
+description: "Clashes between sovereignty norms and GVC interoperability norms are settled by which norms middle powers turn into auditable standards."
+date-modified: "2026-12-24"
+title-block-banner: true
+lang: en
+---
+
+## In plain terms
+
+Governments announce rules, but those rules only shape supply chains once they are written into technical standards that auditors can check. This hypothesis says middle powers often decide which principles survive that translation.
+
+## The claim
+
+The outcome of clashes between sovereignty norms and GVC interoperability norms depends on which norms middle powers convert into auditable technical standards.
+
+## Why it might hold
+
+1. **Standards are the working layer.** Firms comply with certification schemes and technical specifications, not with broad declarations.
+2. **Middle powers host the venues.** Standards bodies, testing labs, and certification agencies in middle-power hubs give those countries a say in what gets written.
+3. **Translation adds choices.** Each step from principle to standard involves decisions about scope, measurement, and enforcement.
+
+## Competing view
+
+Great powers may write the standards directly and leave middle powers as passive adopters. In that case, the translation step adds little. This hypothesis depends on that step being real and consequential.
+
+## Falsified if
+
+Standards outcomes track great-power norms directly, with no observable middle-power translation step between them.
+
+## What to watch
+
+- Standards-body submissions from middle-power hubs.
+- Certification regimes and their adoption by suppliers.
+- Harmonization or divergence in regulatory text across jurisdictions.
+
+## Key terms
+
+- **Interoperability:** the ability of systems or products from different sources to work together.
+- **Certification:** a formal check that a product or process meets a specified standard.
+
+## Scenario link
+
+Mechanism linking both axes. If later you want eight scenarios instead of four, this is the candidate third axis.
