@@ -5,10 +5,6 @@ project:
   output-dir: _site
   render:
     - "**/*.qmd"
-  resources:
-    - "*.png"
-    - "*.svg"
-# explicitly tells Quarto to copy PNG and SVG files from your project root.
 # https://quarto.org/docs/reference/projects/websites.html
     
 title-zh-TW: "sts.footprints.cv"
